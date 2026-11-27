@@ -71,7 +71,8 @@ class ClinicsController extends Controller
         }
         
         ///////////////////
-        return view($this->viewFolder . '.index', ['moduleList' => $this->moduleList(), 'moduleActive' => $this->module, 'data' => $data, 'datum' => $datum, 'selectItems' => $this->selectItems(), 'inputFormHeader' => 'Input New ' . $this->model, 'formAction' => 'store', 'viewFolder' => $this->viewFolder, 'modalSize' => $this->modalSize]);
+        $user = Auth::user();
+        return view($this->viewFolder . '.index', ['moduleList' => $this->moduleList(), 'moduleActive' => $this->module, 'data' => $data, 'datum' => $datum, 'selectItems' => $this->selectItems(), 'inputFormHeader' => 'Input New ' . $this->model, 'formAction' => 'store', 'viewFolder' => $this->viewFolder, 'modalSize' => $this->modalSize, 'user'=>$user]);
     }
 
     /**
@@ -82,13 +83,15 @@ class ClinicsController extends Controller
     
     public function create(Request $request)
     {
+        $user = Auth::user();
         $data = $this->getData($request->input());
         $datum = (object)['id' => null, 'created_at' => null, 'updated_at' => null];
-        
-        return view($this->viewFolder . '.index', ['moduleList' => $this->moduleList(), 'moduleActive' => $this->module, 'data' => $data, 'datum' => $datum, 'selectItems' => $this->selectItems(), 'inputFormHeader' => 'Input New ' . $this->model, 'formAction' => 'store', 'viewFolder' => $this->viewFolder, 'modalSize' => $this->modalSize, 'modal' => true]);
+        if (Auth::check()){
+            return view($this->viewFolder . '.index', ['moduleList' => $this->moduleList(), 'moduleActive' => $this->module, 'data' => $data, 'datum' => $datum, 'selectItems' => $this->selectItems(), 'inputFormHeader' => 'Input New ' . $this->model, 'formAction' => 'store', 'viewFolder' => $this->viewFolder, 'modalSize' => $this->modalSize, 'modal' => true, 'user'=>$user]);
+        } else {
+            return view($this->viewFolder . '.inputForm', ['datum' => $datum, 'formAction' => 'store', 'viewFolder' => $this->viewFolder, 'user'=>$user]);
+        }
     }
-    
-
     /**
      * Store a newly created resource in storage.
      *
@@ -107,19 +110,24 @@ class ClinicsController extends Controller
             $userC = $params['user'];
             unset($params['user']);
         }
-        $params['created_by'] = $user->id;
-        $params['updated_by'] = $user->id;
+        if(isset($user->id)){
+            $params['created_by'] = $user->id;
+            $params['updated_by'] = $user->id;
+        }
         //dd($params);
         $clinicObj = Clinic::create($params);
         if(!empty($userC)){
             $userC['name'] = $userC['f_name'] . ' ' . $userC['m_name'] . ' ' . $userC['l_name'];
             $userC['user_type'] = 'Clinic';
             $userC['clinic_id'] = $clinicObj->id;
-            $userC['approved'] = 1;
-            // $userC['active'] = 2;
-            $userC['created_by'] = $user->id;
-            $userC['updated_by'] = $user->id;
-            $userC['password'] = Hash::make($this->defaultPassword);
+            if(!isset($user->id))
+                $userC['active'] = 2;
+            else{
+                $userC['approved'] = 1;
+                $userC['created_by'] = $user->id;
+                $userC['updated_by'] = $user->id;
+                $userC['password'] = Hash::make($this->defaultPassword);
+            }
             $userObj = User::create($userC)->assignRole('Clinic Admin');
             
         }
@@ -161,7 +169,8 @@ class ClinicsController extends Controller
     {
         $data = $this->getData($request->input());
         $datum = $clinic;
-        return view($this->viewFolder . '.index', ['moduleList' => $this->moduleList(), 'moduleActive' => $this->module, 'data' => $data, 'datum' => $datum, 'inputFormHeader' => 'Edit ' . $this->model, 'formAction' => 'update', 'viewFolder' => $this->viewFolder, 'modalSize' => $this->modalSize]);
+        $user = Auth::user();
+        return view($this->viewFolder . '.index', ['moduleList' => $this->moduleList(), 'moduleActive' => $this->module, 'data' => $data, 'datum' => $datum, 'inputFormHeader' => 'Edit ' . $this->model, 'formAction' => 'update', 'viewFolder' => $this->viewFolder, 'modalSize' => $this->modalSize, 'user'=>$user]);
     }
 
     /**
@@ -222,7 +231,7 @@ class ClinicsController extends Controller
     }
 
     private function queryBuilder($model, $search_query){
-        $condition[] = [$model . '.active', 1];
+        $condition[] = [$model . '.active', '<>', 0];
         if(!empty($search_query)){
             foreach($search_query as $colName => $searchDet){
                 if($searchDet != "")

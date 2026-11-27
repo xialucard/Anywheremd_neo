@@ -28,6 +28,7 @@ use App\Http\Controllers\PatientRecordsController;
 
 Route::redirect('/', '/home');
 // Route::redirect('/', 'welcome');
+Route::resource('clinics', ClinicsController::class)->only('create', 'store');
 
 Auth::routes();
 Route::group(['middleware' => ['auth', 'permission']], function() {
@@ -91,7 +92,7 @@ Route::group(['middleware' => ['auth', 'permission']], function() {
     Route::get('/doctors_home/{yr?}/{mon?}/{dayNum?}/{specialty?}', [DoctorsHomeController::class, 'index'])->name('doctors_home.index');
     Route::resource('roles', RolesController::class);
     Route::resource('users', UsersController::class);
-    Route::resource('clinics', ClinicsController::class);
+    Route::resource('clinics', ClinicsController::class)->except('create', 'store');
     Route::resource('doctors', DoctorsController::class);
     Route::resource('patient_records', PatientRecordsController::class)->only('index', 'show');
 });

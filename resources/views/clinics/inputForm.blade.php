@@ -1,3 +1,14 @@
+@if(!isset($user->id))
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+<link href="{{ asset('css/app.css') }}" rel="stylesheet">
+<link href="{{ asset('css/custom.css') }}" rel="stylesheet">
+<div class="container">
+<form {{ isset($formId) ? 'id=' . $formId : '' }} action="{{ Route::has($viewFolder . '.' . $formAction) ? route($viewFolder . '.' . $formAction, $datum->id) : ''}}" method="POST" enctype="multipart/form-data">
+  {{-- @csrf
+  @if ($datum->id != null)
+      @method('PATCH')
+  @endif  --}}
+@endif
 <div class="card mb-3">
   <div class="card-header">
     Clinic Contact Info
@@ -78,6 +89,12 @@
     </div>
   </div>
 </div>
+
+@if(!isset($user->id))
+<button type="submit" class="btn btn-primary">Submit</button>
+</form>
+</div>
+@else
 <div class="card">
   <div class="card-body">
     @if ($datum->created_at != null)
@@ -85,6 +102,9 @@
     @endif
   </div>
 </div>
+@endif
+
+
 
 
 

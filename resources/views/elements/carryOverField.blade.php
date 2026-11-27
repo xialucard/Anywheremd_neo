@@ -7,24 +7,24 @@
     @if(!isset($referal_conso))
     <div class="card mb-3">
         <div class="card-header @if(!isset($referal_conso)) bg-warning @else bg-secondary text-light @endif">@if(!isset($referal_conso)) Dr. {{ $datum->doctor->name }} @else Dr. {{ $datum->doctor->name }} @endif</div>
-        <div class="card-body">{{ isset($fieldEntry) && $fieldEntry != '' ? $fieldEntry : '' }}</div>
+        <div class="card-body">{!! nl2br(e(isset($fieldEntry) && $fieldEntry != '' ? $fieldEntry : '')) !!}</div>
     </div>
     @else
     <div class="card mb-3">
         <div class="card-header @if(!isset($referal_conso)) bg-warning @else bg-secondary text-light @endif">@if(!isset($referal_conso)) Dr. {{ $datum->doctor->name }} @else Dr. {{ $datum->doctor->name }} @endif</div>
-        <div class="card-body">{{ isset($fieldEntryOrig) && $fieldEntryOrig != '' ? $fieldEntryOrig : '' }}</div>
+        <div class="card-body">{!! nl2br(e(isset($fieldEntryOrig) && $fieldEntryOrig != '' ? $fieldEntryOrig : '')) !!}</div>
     </div>
     @endif
     @foreach($datum->consultation_referals()->get() as $ref)
         @if(isset($ref[$fieldName]))
     <div class="card mb-3">
         <div class="card-header @if(!isset($referal_conso) || (isset($referal_conso) && $referal_conso->id != $ref->id)) bg-secondary text-light @else bg-warning @endif">@if(!isset($referal_conso) || (isset($referal_conso) && $referal_conso->id != $ref->id)) Dr. {{ $ref->doctor->name }} @else Dr. {{ $ref->doctor->name }} @endif</div>
-        <div class="card-body">{{ $ref[$fieldName] }}</div>
+        <div class="card-body">{!! nl2br(e($ref[$fieldName])) !!}</div>
     </div>
         @else
     <div class="card mb-3">
         <div class="card-header @if(!isset($referal_conso) || (isset($referal_conso) && $referal_conso->id != $ref->id)) bg-secondary text-light @else bg-warning @endif">@if(!isset($referal_conso) || (isset($referal_conso) && $referal_conso->id != $ref->id)) Dr. {{ $ref->doctor->name }} @else Dr. {{ $ref->doctor->name }} @endif</div>
-        <div class="card-body">{{ isset($ref->printable_form[$fieldName]) && $ref->printable_form[$fieldName] != "" ? $ref->printable_form[$fieldName] : '' }}</div>
+        <div class="card-body">{!! nl2br(e(isset($ref->printable_form[$fieldName]) && $ref->printable_form[$fieldName] != "" ? $ref->printable_form[$fieldName] : '')) !!}</div>
     </div>    
         @endif
     @endforeach

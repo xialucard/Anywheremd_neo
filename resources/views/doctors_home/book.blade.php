@@ -3436,9 +3436,9 @@
                   <div class="card-header">Subjective Findings</div>
                   <div class="card-body table-responsive" style="height:300px; max-height: 300px">
                     <p>
-                      <strong>Reason for Visit/Chief Complaint:</strong><div class="m-3" id="{{ $viewFolder }}_prev_sum_complain">{!! htmlspecialchars(isset($bookings[0]->complain) ? nl2br($bookings[0]->complain) : '') !!}</div><br>
-                      <strong>History of Present Illness:</strong><div class="m-3" id="{{ $viewFolder }}_prev_sum_docNotesHPI">{!! htmlspecialchars(isset($bookings[0]->docNotesHPI) ? nl2br($bookings[0]->docNotesHPI) : '') !!}</div><br>
-                      <strong>Subjective Complaints:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_docNotesSubject">{!! htmlspecialchars(isset($bookings[0]->docNotesSubject) ? nl2br($bookings[0]->docNotesSubject) : '') !!}</div><br>
+                      <strong>Reason for Visit/Chief Complaint:</strong><div class="m-3" id="{{ $viewFolder }}_prev_sum_complain">{!! isset($bookings[0]->complain) ? nl2br(htmlspecialchars($bookings[0]->complain)) : '' !!}</div><br>
+                      <strong>History of Present Illness:</strong><div class="m-3" id="{{ $viewFolder }}_prev_sum_docNotesHPI">{!! isset($bookings[0]->docNotesHPI) ? nl2br(htmlspecialchars($bookings[0]->docNotesHPI)) : '' !!}</div><br>
+                      <strong>Subjective Complaints:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_docNotesSubject">{!! isset($bookings[0]->docNotesSubject) ? nl2br(htmlspecialchars($bookings[0]->docNotesSubject)) : '' !!}</div><br>
                     </p>
                   </div>
                 </div>
@@ -3530,7 +3530,7 @@
                     </div>
                     @endif
                     <p>
-                      <strong>PE Findings:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_docNotes">{!! htmlspecialchars(isset($bookings[0]->docNotes) ? nl2br($bookings[0]->docNotes) : '') !!}</div><br>
+                      <strong>PE Findings:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_docNotes">{!! isset($bookings[0]->docNotes) ? nl2br(htmlspecialchars($bookings[0]->docNotes)) : '' !!}</div><br>
                     </p>
                   </div>
                 </div>
@@ -3539,8 +3539,8 @@
                   <div class="card-body table-responsive" style="height:300px; max-height: 300px">
                     <p>
                       <strong>Primary Diagnosis:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_primary_assessment">{!! htmlspecialchars(isset($bookings[0]->primary_assessment) ? $bookings[0]->primary_assessment : '') !!}</div><br>
-                      <strong>Secondary Diagnosis:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_assessment">{!! htmlspecialchars(isset($bookings[0]->assessment) ? nl2br($bookings[0]->assessment) : '') !!}</div><br>
-                      <strong>Discharge Diagnosis (Post-op Diagnosis):</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_post_op_assessment">{!! htmlspecialchars(isset($bookings[0]->post_op_assessment) ? nl2br($bookings[0]->post_op_assessment) : '') !!}</div><br>
+                      <strong>Secondary Diagnosis:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_assessment">{!! isset($bookings[0]->assessment) ? nl2br(htmlspecialchars($bookings[0]->assessment)) : '' !!}</div><br>
+                      <strong>Discharge Diagnosis (Post-op Diagnosis):</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_post_op_assessment">{!! isset($bookings[0]->post_op_assessment) ? nl2br(htmlspecialchars($bookings[0]->post_op_assessment)) : '' !!}</div><br>
                     </p>
                   </div>
                 </div>
@@ -3549,7 +3549,7 @@
                   <div class="card-body table-responsive" style="height:300px; max-height: 300px">
                     @if($bookings[0]->booking_type == 'Dialysis')
                     <p>
-                      <strong>Plan:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_planMed">{!! htmlspecialchars(isset($bookings[0]->planMed) ? nl2br($bookings[0]->planMed) : '') !!}</div><br>
+                      <strong>Plan:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_planMed">{!! isset($bookings[0]->planMed) ? nl2br(htmlspecialchars($bookings[0]->planMed)) : '' !!}</div><br>
                       <strong>Current Meds Onboard:</strong>
                       <div class="table-responsive" style="max-height: 300px">
                         <table class="table table-bordered table-striped table-hover table-sm medsOn">
@@ -3576,12 +3576,12 @@
                     </p>
                     @else
                     <p>
-                      <strong>Diagnostics:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_diagnosis">{!! htmlspecialchars(isset($bookings[0]->printable_form['diagnosis']) ? nl2br($bookings[0]->printable_form['diagnosis']) : '') !!}</div><br>
-                      <strong>Medical Therapeutics:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_planMed">{!! htmlspecialchars(isset($bookings[0]->planMed) ? nl2br($bookings[0]->planMed) : '') !!}</div><br>
-                      <strong>Medication Given in Recovery:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_medication_given_recovery">{!! htmlspecialchars(isset($bookings[0]->printable_form['medication_given_recovery']) ? nl2br($bookings[0]->printable_form['medication_given_recovery']) : '') !!}</div><br>
-                      <strong>Discharge Medications (dose, frequency, duration):</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_discharge_medication">{!! htmlspecialchars(isset($bookings[0]->printable_form['discharge_medication']) ? nl2br($bookings[0]->printable_form['discharge_medication']) : '') !!}</div><br>
-                      <strong>Surgery (Planned/Performed):</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_plan">{!! htmlspecialchars(isset($bookings[0]->plan) ? nl2br($bookings[0]->plan) : '') !!}</div><br>
-                      <strong>Remarks:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_planRem">{!! htmlspecialchars(isset($bookings[0]->planRem) ? nl2br($bookings[0]->planRem) : '') !!}</div><br>
+                      <strong>Diagnostics:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_diagnosis">{!! isset($bookings[0]->printable_form['diagnosis']) ? nl2br(htmlspecialchars($bookings[0]->printable_form['diagnosis'])) : '' !!}</div><br>
+                      <strong>Medical Therapeutics:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_planMed">{!! isset($bookings[0]->planMed) ? nl2br(htmlspecialchars($bookings[0]->planMed)) : '' !!}</div><br>
+                      <strong>Medication Given in Recovery:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_medication_given_recovery">{!! isset($bookings[0]->printable_form['medication_given_recovery']) ? nl2br(htmlspecialchars($bookings[0]->printable_form['medication_given_recovery'])) : '' !!}</div><br>
+                      <strong>Discharge Medications (dose, frequency, duration):</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_discharge_medication">{!! isset($bookings[0]->printable_form['discharge_medication']) ? nl2br(htmlspecialchars($bookings[0]->printable_form['discharge_medication'])) : '' !!}</div><br>
+                      <strong>Surgery (Planned/Performed):</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_plan">{!! isset($bookings[0]->plan) ? nl2br(htmlspecialchars($bookings[0]->plan)) : '' !!}</div><br>
+                      <strong>Remarks:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_planRem">{!! isset($bookings[0]->planRem) ? nl2br(htmlspecialchars($bookings[0]->planRem)) : '' !!}</div><br>
                     </p>
                     @endif
                   </div>
@@ -8777,9 +8777,9 @@
                     <div class="card-body table-responsive" style="height:300px; max-height: 300px">
                       <p>
                         {{-- @if(($datum->docNotesHPI == "" && isset($carryOverBookingsHPI[0]->docNotesHPI)) || (isset($carryOverBookingsHPI[0]->docNotesHPI) && $datum->doctor_id == $carryOverBookingsHPI[0]->doctor_id && $carryOverBookingsHPI[0]->docNotesHPI == $datum->docNotesHPI))<br>[carry over from {{ $carryOverBookingsHPI[0]->booking_type == '' ? 'Consultation' : $carryOverBookingsHPI[0]->booking_type }} booking last {{ $carryOverBookingsHPI[0]->bookingDate }}]@endif --}}
-                        <strong>Reason for Visit/Chief Complaint:</strong><div class="m-3">{!! htmlspecialchars(isset($datum->complain) ? nl2br($datum->complain) : '') !!}</div><br>
-                        <strong>History of Present Illness:</strong><div class="m-3">{!! htmlspecialchars(isset($datum->docNotesHPI) ? nl2br($datum->docNotesHPI) : '') !!}</div><br>
-                        <strong>Subjective Complaints:</strong><br><div class="m-3">{!! htmlspecialchars(isset($datum->docNotesSubject) ? nl2br($datum->docNotesSubject) : '') !!}</div><br>
+                        <strong>Reason for Visit/Chief Complaint:</strong><div class="m-3">{!! isset($datum->complain) ? nl2br(htmlspecialchars($datum->complain)) : '' !!}</div><br>
+                        <strong>History of Present Illness:</strong><div class="m-3">{!! isset($datum->docNotesHPI) ? nl2br(htmlspecialchars($datum->docNotesHPI)) : '' !!}</div><br>
+                        <strong>Subjective Complaints:</strong><br><div class="m-3">{!! isset($datum->docNotesSubject) ? nl2br(htmlspecialchars($datum->docNotesSubject)) : '' !!}</div><br>
                       </p>
                       {{-- <small class="text-muted">Note: Red = no new input (carried over). Orange = input present and unchanged from the previous booking.</small> --}}
                     </div>
@@ -8873,7 +8873,7 @@
                       @endif
                       <p>
                         {{-- @if(($datum->docNotesHPI == "" && isset($carryOverBookingsHPI[0]->docNotesHPI)) || (isset($carryOverBookingsHPI[0]->docNotesHPI) && $datum->doctor_id == $carryOverBookingsHPI[0]->doctor_id && $carryOverBookingsHPI[0]->docNotesHPI == $datum->docNotesHPI))<br>[carry over from {{ $carryOverBookingsHPI[0]->booking_type == '' ? 'Consultation' : $carryOverBookingsHPI[0]->booking_type }} booking last {{ $carryOverBookingsHPI[0]->bookingDate }}]@endif --}}
-                        <strong>PE Findings:</strong><br><div class="m-3">{!! htmlspecialchars(isset($datum->docNotes) ? nl2br($datum->docNotes) : '') !!}</div><br>
+                        <strong>PE Findings:</strong><br><div class="m-3">{!! isset($datum->docNotes) ? nl2br(htmlspecialchars($datum->docNotes)) : '' !!}</div><br>
                       </p>
                       {{-- <div class="card mb-3">
                         <div class="card-header">Intraoperative Findings</div>
@@ -8893,11 +8893,11 @@
                     <div class="card-body table-responsive" style="height:300px; max-height: 300px">
                       <p>
                         {{-- @if(!isset($datum->icd_code_obj->icd_code) || (isset($datum->icd_code_obj->icd_code) && $datum->icd_code_obj->icd_code == "" && isset($carryOverBookingsICD[0]->icd_code_obj->icd_code)) || (isset($carryOverBookingsICD[0]->icd_code_obj->icd_code) && $datum->doctor_id == $carryOverBookingsICD[0]->doctor_id && $carryOverBookingsICD[0]->icd_code_obj->icd_code == $datum->icd_code_obj->icd_code))<br>[carry over from {{ $carryOverBookingsICD[0]->booking_type == '' ? 'Consultation' : $carryOverBookingsICD[0]->booking_type }} booking last {{ $carryOverBookingsICD[0]->bookingDate }}]@endif --}}
-                        <strong>Primary Diagnosis:</strong> <div class="m-3">{!! htmlspecialchars(isset($datum->primary_assessment) ? nl2br($datum->primary_assessment) : '') !!}</div><br>
+                        <strong>Primary Diagnosis:</strong> <div class="m-3">{!! isset($datum->primary_assessment) ? nl2br(htmlspecialchars($datum->primary_assessment)) : '' !!}</div><br>
                         {{-- @if(($datum->assessment == "" && isset($carryOverBookings[0]->assessment)) || (isset($carryOverBookings[0]->assessment) && $datum->doctor_id == $carryOverBookings[0]->doctor_id && $carryOverBookings[0]->assessment == $datum->assessment))<br>[carry over from {{ $carryOverBookings[0]->booking_type == '' ? 'Consultation' : $carryOverBookings[0]->booking_type }} booking last {{ $carryOverBookings[0]->bookingDate }}]@endif --}}
-                        <strong>Secondary Diagnosis:</strong><br><div class="m-3">{!! htmlspecialchars(isset($datum->assessment) ? nl2br($datum->assessment) : '') !!}</div><br>
+                        <strong>Secondary Diagnosis:</strong><br><div class="m-3">{!! isset($datum->assessment) ? nl2br(htmlspecialchars($datum->assessment)) : '' !!}</div><br>
                         {{-- @if(($datum->post_op_assessment == "" && isset($carryOverBookingsPostOp[0]->post_op_assessment)) || (isset($carryOverBookingsPostOp[0]->post_op_assessment) && $datum->doctor_id == $carryOverBookingsPostOp[0]->doctor_id && $carryOverBookingsPostOp[0]->post_op_assessment == $datum->post_op_assessment))<br>[carry over from {{ $carryOverBookingsPostOp[0]->booking_type == '' ? 'Consultation' : $carryOverBookingsPostOp[0]->booking_type }} booking last {{ $carryOverBookingsPostOp[0]->bookingDate }}]@endif --}}
-                        <strong>Discharge Diagnosis (Post-op Diagnosis):</strong><br><div class="m-3">{!! htmlspecialchars(isset($datum->post_op_assessment) ? nl2br($datum->post_op_assessment) : '') !!}</div><br>
+                        <strong>Discharge Diagnosis (Post-op Diagnosis):</strong><br><div class="m-3">{!! isset($datum->post_op_assessment) ? nl2br(htmlspecialchars($datum->post_op_assessment)) : '' !!}</div><br>
                       </p>
                       {{-- <small class="text-muted">Note: Red = no new input (carried over). Orange = input present and unchanged from the previous booking.</small> --}}
                     </div>
@@ -8936,15 +8936,15 @@
                       </p>
                       @else
                       <p>
-                        <strong>Diagnostics:</strong><br><div class="m-3">{!! htmlspecialchars(isset($datum->printable_form['diagnosis']) ? nl2br($datum->printable_form['diagnosis']) : '') !!}</div><br>
+                        <strong>Diagnostics:</strong><br><div class="m-3">{!! isset($datum->printable_form['diagnosis']) ? nl2br(htmlspecialchars($datum->printable_form['diagnosis'])) : '' !!}</div><br>
                         {{-- @if(($datum->planMed == "" && isset($carryOverBookingsPlanMed[0]->planMed)) || (isset($carryOverBookingsPlanMed[0]->planMed) && $datum->doctor_id == $carryOverBookingsPlanMed[0]->doctor_id && $carryOverBookingsPlanMed[0]->planMed == $datum->planMed))<br>[carry over from {{ $carryOverBookingsPlanMed[0]->booking_type == '' ? 'Consultation' : $carryOverBookingsPlanMed[0]->booking_type }} booking last {{ $carryOverBookingsPlanMed[0]->bookingDate }}]@endif --}}
-                        <strong>Medical Therapeutics:</strong><br><div class="m-3">{!! htmlspecialchars(isset($datum->planMed) ? nl2br($datum->planMed) : '') !!}</div><br>
-                        <strong>Medication Given in Recovery:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_givenMed">{!! htmlspecialchars(isset($datum->printable_form['medication_given_recovery']) ? nl2br($datum->printable_form['medication_given_recovery']) : '') !!}</div><br>
-                        <strong>Discharge Medications (dose, frequency, duration):</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_dischargeMed">{!! htmlspecialchars(isset($datum->printable_form['discharge_medication']) ? nl2br($datum->printable_form['discharge_medication']) : '') !!}</div><br>
+                        <strong>Medical Therapeutics:</strong><br><div class="m-3">{!! isset($datum->planMed) ? nl2br(htmlspecialchars($datum->planMed)) : '' !!}</div><br>
+                        <strong>Medication Given in Recovery:</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_givenMed">{!! isset($datum->printable_form['medication_given_recovery']) ? nl2br(htmlspecialchars($datum->printable_form['medication_given_recovery'])) : '' !!}</div><br>
+                        <strong>Discharge Medications (dose, frequency, duration):</strong><br><div class="m-3" id="{{ $viewFolder }}_prev_sum_dischargeMed">{!! isset($datum->printable_form['discharge_medication']) ? nl2br(htmlspecialchars($datum->printable_form['discharge_medication'])) : '' !!}</div><br>
                         {{-- @if(($datum->plan == "" && isset($carryOverBookingsPlan[0]->plan)) || (isset($carryOverBookingsPlan[0]->plan) && $datum->doctor_id == $carryOverBookingsPlan[0]->doctor_id && $carryOverBookingsPlan[0]->plan == $datum->plan))<br>[carry over from {{ $carryOverBookingsPlan[0]->booking_type == '' ? 'Consultation' : $carryOverBookingsPlan[0]->booking_type }} booking last {{ $carryOverBookingsPlan[0]->bookingDate }}]@endif --}}
-                        <strong>Surgery (Planned/Performed):</strong><br><div class="m-3">{!! htmlspecialchars(isset($datum->plan) ? nl2br($datum->plan) : '') !!}</div><br>
+                        <strong>Surgery (Planned/Performed):</strong><br><div class="m-3">{!! isset($datum->plan) ? nl2br(htmlspecialchars($datum->plan)) : '' !!}</div><br>
                         {{-- @if(($datum->planRem == "" && isset($carryOverBookingsPlanRem[0]->planRem)) || (isset($carryOverBookingsPlanRem[0]->planRem) && $datum->doctor_id == $carryOverBookingsPlanRem[0]->doctor_id && $carryOverBookingsPlanRem[0]->planRem == $datum->planRem))<br>[carry over from {{ $carryOverBookingsPlanRem[0]->booking_type == '' ? 'Consultation' : $carryOverBookingsPlanRem[0]->booking_type }} booking last {{ $carryOverBookingsPlanRem[0]->bookingDate }}]@endif --}}
-                        <strong>Remarks:</strong><br><div class="m-3">{!! htmlspecialchars(isset($datum->planRem) ? nl2br($datum->planRem) : '') !!}</div><br>
+                        <strong>Remarks:</strong><br><div class="m-3">{!! isset($datum->planRem) ? nl2br(htmlspecialchars($datum->planRem)) : '' !!}</div><br>
                       </p>
                       {{-- <small class="text-muted">Note: Red = no new input (carried over). Orange = input present and unchanged from the previous booking.</small> --}}
                       @endif
@@ -9167,7 +9167,7 @@
                         @if(stristr($datum->doctor->specialty, 'Ophtha') && $datum->booking_type != "Dialysis")
                         <div class="card mb-3">
                           <div class="card-header">Eye Examination Information</div>
-                          <div class="card-body">
+                          <div class="card-body table-responsive">
                             {{-- <p>
                               <strong>AR OD:</strong> <span class="text-primary">{{ $datum->arod_sphere != 'No Target' ? ($datum->arod_sphere > 0 ? '+' . $datum->arod_sphere : $datum->arod_sphere) . ' - ' . ($datum->arod_cylinder > 0 ? '+' . $datum->arod_cylinder : $datum->arod_cylinder) . ' x ' . $datum->arod_axis : 'No Refraction Possible' }}</span>&nbsp;&nbsp;<span class="text-muted">|</span>&nbsp;&nbsp;
                               <strong>AR OS:</strong> <span class="text-primary">{{ $datum->aros_sphere != 'No Target' ? ($datum->aros_sphere > 0 ? '+' . $datum->aros_sphere : $datum->aros_sphere) . ' - ' . ($datum->aros_cylinder > 0 ? '+' . $datum->aros_cylinder : $datum->aros_cylinder) . ' x ' . $datum->aros_axis : 'No Refraction Possible' }}</span><br>
@@ -9231,7 +9231,7 @@
                                     <td>{{ $datum->pinoscor_den != '' ? $datum->pinoscor_num . ' / ' . $datum->pinoscor_den : $datum->pinoscor_num }}</td> --}}
                                     <td>
                                       <div class="input-group mb-3 flex-nowrap">
-                                        <select class="form-select" name="{{ $viewFolder }}[pinodcor_num]" id="{{ $viewFolder }}_pinodcor_num" placeholder="" onchange="
+                                        <select class="form-select" name="{{ $viewFolder }}[pinodcor_num]" id="{{ $viewFolder }}_pinodcor_num" style="min-width: 80px;" placeholder="" onchange="
                                           if($(this).val() == 'CF' || $(this).val() == 'HM' || $(this).val() == 'GLP' || $(this).val() == 'PLP' || $(this).val() == 'NLP' || $(this).val() == 'NA'){
                                             $('#{{ $viewFolder }}_pinodcor_den').prop('disabled', true);
                                           }else{
@@ -9252,7 +9252,7 @@
                                           <option value="NA">NA</option> --}}
                                         </select>
                                         <span class="input-group-text">/</span>
-                                        <select class="form-select" name="{{ $viewFolder }}[pinodcor_den]" id="{{ $viewFolder }}_pinodcor_den" placeholder="" {{ isset($datum->id) && ($datum->pinodcor_num == 'CF' || $datum->pinodcor_num == 'HM' || $datum->pinodcor_num == 'GLP' || $datum->pinodcor_num == 'PLP' || $datum->pinodcor_num == 'NLP' || $datum->pinodcor_num == 'NA') ? 'disabled' : '' }}>
+                                        <select class="form-select" name="{{ $viewFolder }}[pinodcor_den]" id="{{ $viewFolder }}_pinodcor_den" style="min-width: 80px;" placeholder="" {{ isset($datum->id) && ($datum->pinodcor_num == 'CF' || $datum->pinodcor_num == 'HM' || $datum->pinodcor_num == 'GLP' || $datum->pinodcor_num == 'PLP' || $datum->pinodcor_num == 'NLP' || $datum->pinodcor_num == 'NA') ? 'disabled' : '' }}>
                                           <option value="" {{ isset($datum->id) && $datum->pinodcor_den == '' ? 'selected' : '' }}>-</option>
                                           @php
                                             $limit = 30;
@@ -9281,7 +9281,7 @@
                                     </td>
                                     <td>
                                       <div class="input-group mb-3 flex-nowrap">
-                                        <select class="form-select" name="{{ $viewFolder }}[pinoscor_num]" id="{{ $viewFolder }}_pinoscor_num" placeholder="" onchange="
+                                        <select class="form-select" name="{{ $viewFolder }}[pinoscor_num]" id="{{ $viewFolder }}_pinoscor_num" style="min-width: 80px;" placeholder="" onchange="
                                           if($(this).val() == 'CF' || $(this).val() == 'HM' || $(this).val() == 'GLP' || $(this).val() == 'PLP' || $(this).val() == 'NLP' || $(this).val() == 'NA'){
                                             $('#{{ $viewFolder }}_pinoscor_den').prop('disabled', true);
                                           }else{
@@ -9302,7 +9302,7 @@
                                           <option value="NA">NA</option> --}}
                                         </select>
                                         <span class="input-group-text">/</span>
-                                        <select class="form-select" name="{{ $viewFolder }}[pinoscor_den]" id="{{ $viewFolder }}_pinoscor_den" placeholder="" {{ isset($datum->id) &&  ($datum->pinoscor_num == 'CF' || $datum->pinoscor_num == 'HM' || $datum->pinoscor_num == 'GLP' || $datum->pinoscor_num == 'PLP' || $datum->pinoscor_num == 'NLP' || $datum->pinoscor_num == 'NA') ? 'disabled' : '' }}>
+                                        <select class="form-select" name="{{ $viewFolder }}[pinoscor_den]" id="{{ $viewFolder }}_pinoscor_den" style="min-width: 80px;" placeholder="" {{ isset($datum->id) &&  ($datum->pinoscor_num == 'CF' || $datum->pinoscor_num == 'HM' || $datum->pinoscor_num == 'GLP' || $datum->pinoscor_num == 'PLP' || $datum->pinoscor_num == 'NLP' || $datum->pinoscor_num == 'NA') ? 'disabled' : '' }}>
                                           <option value="" {{ isset($datum->id) && $datum->pinoscor_den == '' ? 'selected' : '' }}>-</option>
                                           @php
                                             $limit = 30;
