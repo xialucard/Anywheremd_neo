@@ -467,7 +467,7 @@
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
                         $('#anesthesiaRecordsLink').removeClass('active');
-                        $('#anesthesiaCLink').removeClass('active');
+                        $('#anesthesiaCareUnitLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
@@ -508,8 +508,7 @@
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
                         $('#anesthesiaRecordsLink').removeClass('active');
-                        $('#anesthesiaRecordsLink').removeClass('active');
-                        $('#anesthesiaCLink').removeClass('active');
+                        $('#anesthesiaCareUnitLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
@@ -551,7 +550,7 @@
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
                         $('#anesthesiaRecordsLink').removeClass('active');
-                        $('#anesthesiaCLink').removeClass('active');
+                        $('#anesthesiaCareUnitLink').removeClass('active');
                         $('#DischargeSumInput').show();
                         $('#CreatePDFDischargeSumDiv').show();
                         $('#PostOpInput').hide();
@@ -594,7 +593,7 @@
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
                         $('#anesthesiaRecordsLink').removeClass('active');
-                        $('#anesthesiaCLink').removeClass('active');
+                        $('#anesthesiaCareUnitLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
@@ -634,7 +633,7 @@
                         $('#nurseNotesLink').removeClass('active');
                         $('#undertakingLink').removeClass('active');
                         $('#anesthesiaRecordsLink').removeClass('active');
-                        $('#anesthesiaCLink').removeClass('active');
+                        $('#anesthesiaCareUnitLink').removeClass('active');
                         $('#postOpLink').removeClass('active');
                         $('#orTechLink').removeClass('active');
                         $('#DischargeSumInput').hide();
@@ -678,7 +677,7 @@
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
                         $('#anesthesiaRecordsLink').removeClass('active');
-                        $('#anesthesiaCLink').removeClass('active');
+                        $('#anesthesiaCareUnitLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
@@ -720,7 +719,7 @@
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
                         $('#anesthesiaRecordsLink').removeClass('active');
-                        $('#anesthesiaCLink').removeClass('active');
+                        $('#anesthesiaCareUnitLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
@@ -761,7 +760,7 @@
                         $('#orTechLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
                         $('#anesthesiaRecordsLink').removeClass('active');
-                        $('#anesthesiaCLink').removeClass('active');
+                        $('#anesthesiaCareUnitLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').show();
@@ -803,7 +802,7 @@
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
                         $('#anesthesiaRecordsLink').removeClass('active');
-                        $('#anesthesiaCLink').removeClass('active');
+                        $('#anesthesiaCareUnitLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
@@ -845,7 +844,7 @@
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
                         $('#anesthesiaRecordsLink').removeClass('active');
-                        $('#anesthesiaCLink').removeClass('active');
+                        $('#anesthesiaCareUnitLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
