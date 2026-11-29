@@ -96,7 +96,7 @@
         <tr>
             <td style="width: 50%; padding: 5px; border: 1px solid black;"><strong>Preoperative Diagnosis:</strong><br>&nbsp;</td>
             <td style="width: 50%; padding: 5px; border: 1px solid black;" colspan="2"><strong>Operative Diagnosis:</strong><br>&nbsp;</td>
-            <td style="width: 50%; padding: 5px; border: 1px solid black;"><strong>Anesthesiologist:</strong><br>&nbsp;</td>
+            <td style="width: 50%; padding: 5px; border: 1px solid black;" colspan="2"><strong>Anesthesiologist:</strong><br>&nbsp;</td>
         </tr>
     </table>
 </body>
