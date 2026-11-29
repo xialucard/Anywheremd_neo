@@ -80,7 +80,7 @@
     </div>
     <table style="width: 100%; border-collapse: collapse; margin-top: 10px;">
         <tr>
-            <td style="width: 50%; padding: 5px; border: 1px solid black; background-color: #000" colspan="5">Anesthesia Record</td>
+            <td style="width: 50%; padding: 5px; border: 1px solid black; background-color: #000; color: #fff;" colspan="5">Anesthesia Record</td>
         </tr>
         <tr>
             <td style="width: 50%; padding: 5px; border: 1px solid black;"><strong>Patient Name:</strong><br>{{ $datum->patient->name }}</td>
