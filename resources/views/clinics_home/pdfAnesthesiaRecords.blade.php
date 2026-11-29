@@ -83,7 +83,7 @@
             <td style="width: 50%; padding: 5px; border: 1px solid black; background-color: #000; color: #fff; text-align: center;" colspan="5">Anesthesia Record</td>
         </tr>
         <tr>
-            <td style="width: 50%; padding: 5px; border: 1px solid black; width: 2in;"><strong>Patient Name:</strong><br>{{ $datum->patient->name }}</td>
+            <td style="width: 50%; padding: 5px; border: 1px solid black; width: 2.5in;"><strong>Patient Name:</strong><br>{{ $datum->patient->name }}</td>
             <td style="width: 50%; padding: 5px; border: 1px solid black;"><strong>Age:</strong><br>{{ floor((strtotime($datum->bookingDate) - strtotime($datum->patient->birthdate))/(60*60*24*365.25)) }}</td>
             <td style="width: 50%; padding: 5px; border: 1px solid black;"><strong>Sex:</strong><br>{{ $datum->patient->gender }}</td>
             <td style="width: 50%; padding: 5px; border: 1px solid black;"><strong>ASA:</strong><br>1 2 3 4 5 6 E</td>
