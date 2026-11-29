@@ -466,6 +466,8 @@
                         $('#orTechLink').removeClass('active');
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
+                        $('#anesthesiaRecordsLink').removeClass('active');
+                        $('#anesthesiaCLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
@@ -505,6 +507,9 @@
                         $('#orTechLink').removeClass('active');
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
+                        $('#anesthesiaRecordsLink').removeClass('active');
+                        $('#anesthesiaRecordsLink').removeClass('active');
+                        $('#anesthesiaCLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
@@ -545,6 +550,8 @@
                         $('#orTechLink').removeClass('active');
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
+                        $('#anesthesiaRecordsLink').removeClass('active');
+                        $('#anesthesiaCLink').removeClass('active');
                         $('#DischargeSumInput').show();
                         $('#CreatePDFDischargeSumDiv').show();
                         $('#PostOpInput').hide();
@@ -586,6 +593,8 @@
                         $('#orTechLink').removeClass('active');
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
+                        $('#anesthesiaRecordsLink').removeClass('active');
+                        $('#anesthesiaCLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
@@ -624,6 +633,8 @@
                         $('#dischargeSummaryLink').removeClass('active');
                         $('#nurseNotesLink').removeClass('active');
                         $('#undertakingLink').removeClass('active');
+                        $('#anesthesiaRecordsLink').removeClass('active');
+                        $('#anesthesiaCLink').removeClass('active');
                         $('#postOpLink').removeClass('active');
                         $('#orTechLink').removeClass('active');
                         $('#DischargeSumInput').hide();
@@ -666,6 +677,8 @@
                         $('#undertakingLink').removeClass('active');
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
+                        $('#anesthesiaRecordsLink').removeClass('active');
+                        $('#anesthesiaCLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
@@ -697,7 +710,7 @@
                         // });
                         $('#iframeDynaForm').attr('src', '{{ Storage::disk('spaces')->exists('/storage/printable_forms_files/pdfORTech_' . (isset($referal_conso->id) ? $referal_conso->id : $datum->id) . '_' . (isset($referal_conso->patient->l_name) ? $referal_conso->patient->l_name : $datum->patient->l_name) . '.pdf') ? Storage::disk('spaces')->temporaryUrl('/storage/printable_forms_files/pdfORTech_' . (isset($referal_conso->id) ? $referal_conso->id : $datum->id) . '_' . (isset($referal_conso->patient->l_name) ? $referal_conso->patient->l_name : $datum->patient->l_name) . '.pdf', now()->addMinutes(10)) : (file_exists(public_path('storage/printable_forms_files/pdfORTech_' . (isset($referal_conso->id) ? $referal_conso->id : $datum->id) . '_' . (isset($referal_conso->patient->l_name) ? $referal_conso->patient->l_name : $datum->patient->l_name) . '.pdf')) ? asset('storage/printable_forms_files/pdfORTech_' . (isset($referal_conso->id) ? $referal_conso->id : $datum->id) . '_' . (isset($referal_conso->patient->l_name) ? $referal_conso->patient->l_name : $datum->patient->l_name) . '.pdf') : 'https://mdbootstrap.com/img/Photos/Others/placeholder.jpg') }}');
                     ">OR Tech</a>
-                    <a href="#" class="list-group-item list-group-item-action" id="dataPrivacyConsentLink" onclick="
+                    <a href="#" class="list-group-item list-group-item-action" id="anesthesiaRecordsLink" onclick="
                         $(this).addClass('active');
                         $('#generalConsentLink').removeClass('active');
                         $('#dischargeSummaryLink').removeClass('active');
@@ -706,6 +719,8 @@
                         $('#orTechLink').removeClass('active');
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
+                        $('#anesthesiaRecordsLink').removeClass('active');
+                        $('#anesthesiaCLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
@@ -745,6 +760,8 @@
                         $('#undertakingLink').removeClass('active');
                         $('#orTechLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
+                        $('#anesthesiaRecordsLink').removeClass('active');
+                        $('#anesthesiaCLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').show();
@@ -776,7 +793,7 @@
                         // });
                         $('#iframeDynaForm').attr('src', '{{ Storage::disk('spaces')->exists('/storage/printable_forms_files/pdfPostOp_' . (isset($referal_conso->id) ? $referal_conso->id : $datum->id) . '_' . (isset($referal_conso->patient->l_name) ? $referal_conso->patient->l_name : $datum->patient->l_name) . '.pdf') ? Storage::disk('spaces')->temporaryUrl('/storage/printable_forms_files/pdfPostOp_' . (isset($referal_conso->id) ? $referal_conso->id : $datum->id) . '_' . (isset($referal_conso->patient->l_name) ? $referal_conso->patient->l_name : $datum->patient->l_name) . '.pdf', now()->addMinutes(10)) : (file_exists(public_path('storage/printable_forms_files/pdfPostOp_' . (isset($referal_conso->id) ? $referal_conso->id : $datum->id) . '_' . (isset($referal_conso->patient->l_name) ? $referal_conso->patient->l_name : $datum->patient->l_name) . '.pdf')) ? asset('storage/printable_forms_files/pdfPostOp_' . (isset($referal_conso->id) ? $referal_conso->id : $datum->id) . '_' . (isset($referal_conso->patient->l_name) ? $referal_conso->patient->l_name : $datum->patient->l_name) . '.pdf') : 'https://mdbootstrap.com/img/Photos/Others/placeholder.jpg') }}');
                     ">Post Operative Instructions</a>
-                    <a href="#" class="list-group-item list-group-item-action" id="dataPrivacyConsentLink" onclick="
+                    <a href="#" class="list-group-item list-group-item-action" id="anesthesiaCareUnitLink" onclick="
                         $(this).addClass('active');
                         $('#generalConsentLink').removeClass('active');
                         $('#dischargeSummaryLink').removeClass('active');
@@ -785,6 +802,8 @@
                         $('#orTechLink').removeClass('active');
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
+                        $('#anesthesiaRecordsLink').removeClass('active');
+                        $('#anesthesiaCLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
@@ -825,6 +844,8 @@
                         $('#orTechLink').removeClass('active');
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
+                        $('#anesthesiaRecordsLink').removeClass('active');
+                        $('#anesthesiaCLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
