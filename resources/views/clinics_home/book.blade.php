@@ -718,7 +718,6 @@
                         $('#orTechLink').removeClass('active');
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
-                        $('#anesthesiaRecordsLink').removeClass('active');
                         $('#anesthesiaCareUnitLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
@@ -802,7 +801,6 @@
                         $('#postOpLink').removeClass('active');
                         $('#opAdmitLink').removeClass('active');
                         $('#anesthesiaRecordsLink').removeClass('active');
-                        $('#anesthesiaCareUnitLink').removeClass('active');
                         $('#DischargeSumInput').hide();
                         $('#CreatePDFDischargeSumDiv').hide();
                         $('#PostOpInput').hide();
