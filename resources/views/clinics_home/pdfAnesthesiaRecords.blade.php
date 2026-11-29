@@ -91,7 +91,7 @@
         </tr>
         <tr>
             <td style="width: 50%; padding: 5px; border: 1px solid black;" colspan="2"><strong>Procedure:</strong><br>{{ $datum->procedure_details }}</td>
-            <td style="width: 50%; padding: 5px; border: 1px solid black;" colspan="3"><strong>Surgeon/s:</strong><br>$nbsp;</td>
+            <td style="width: 50%; padding: 5px; border: 1px solid black;" colspan="3"><strong>Surgeon/s:</strong><br>&nbsp;</td>
         </tr>
     </table>
 </body>
