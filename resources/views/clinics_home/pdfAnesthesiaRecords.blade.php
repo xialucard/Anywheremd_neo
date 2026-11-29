@@ -98,6 +98,9 @@
             <td style="width: 50%; padding: 5px; border: 1px solid black;" colspan="2"><strong>Operative Diagnosis:</strong><br>&nbsp;</td>
             <td style="width: 50%; padding: 5px; border: 1px solid black;" colspan="2"><strong>Anesthesiologist:</strong><br>&nbsp;</td>
         </tr>
+        <tr>
+            <td style="width: 50%; padding: 5px; border: 1px solid black; background-color: #000; color: #fff; text-align: left;" colspan="5">Preoperative Evaluation</td>
+        </tr>
     </table>
 </body>
 
