@@ -113,6 +113,8 @@ class ClinicsController extends Controller
         if(isset($user->id)){
             $params['created_by'] = $user->id;
             $params['updated_by'] = $user->id;
+        }else{
+            $params['active'] = 2;
         }
         //dd($params);
         $clinicObj = Clinic::create($params);
@@ -131,7 +133,10 @@ class ClinicsController extends Controller
             $userObj = User::create($userC)->assignRole('Clinic Admin');
             
         }
-        return redirect()->route($this->viewFolder . '.index')->with('message', 'New Entry has been created.');
+        if(!isset($user->id))
+            return back()->with('message', 'Clinic registration submitted successfully. Please wait for approval from the administrator.');
+        else
+            return redirect()->route($this->viewFolder . '.index')->with('message', 'New Entry has been created.');
     }
     
 

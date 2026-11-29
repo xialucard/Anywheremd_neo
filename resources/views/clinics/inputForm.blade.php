@@ -1,13 +1,22 @@
 @if(!isset($user->id))
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
 <link href="{{ asset('css/app.css') }}" rel="stylesheet">
 <link href="{{ asset('css/custom.css') }}" rel="stylesheet">
+@if (session()->has('message'))
+<div id="divFlashMessage" class="alert alert-primary mt-4 w-auto z-index-3 position-absolute top-0 start-50 translate-middle">
+    <i class="bi bi-info-circle-fill"></i>&nbsp;{{ session()->get('message') }}
+</div>
+<script type=text/javascript>
+    $("#divFlashMessage").fadeOut(7000);
+</script>
+@endif
 <div class="container">
 <form {{ isset($formId) ? 'id=' . $formId : '' }} action="{{ Route::has($viewFolder . '.' . $formAction) ? route($viewFolder . '.' . $formAction, $datum->id) : ''}}" method="POST" enctype="multipart/form-data">
-  {{-- @csrf
+  @csrf
   @if ($datum->id != null)
       @method('PATCH')
-  @endif  --}}
+  @endif 
 @endif
 <div class="card mb-3">
   <div class="card-header">
