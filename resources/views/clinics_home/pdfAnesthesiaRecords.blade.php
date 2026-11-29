@@ -80,6 +80,9 @@
     </div>
     <table style="width: 100%; border-collapse: collapse; margin-top: 10px;">
         <tr>
+            <td style="width: 50%; padding: 5px; border: 1px solid black; background-color: #000" colspan="5">Anesthesia Record</td>
+        </tr>
+        <tr>
             <td style="width: 50%; padding: 5px; border: 1px solid black;"><strong>Patient Name:</strong><br>{{ $datum->patient->name }}</td>
             <td style="width: 50%; padding: 5px; border: 1px solid black;"><strong>Age:</strong><br>{{ floor((strtotime($datum->bookingDate) - strtotime($datum->patient->birthdate))/(60*60*24*365.25)) }}</td>
             <td style="width: 50%; padding: 5px; border: 1px solid black;"><strong>Sex:</strong><br>{{ $datum->patient->gender }}</td>
@@ -88,7 +91,7 @@
         </tr>
         <tr>
             <td style="width: 50%; padding: 5px; border: 1px solid black;" colspan="3"><strong>Procedure:</strong><br>{{ $datum->procedure_details }}</td>
-            <td style="width: 50%; padding: 5px; border: 1px solid black;" colspan="2"><strong>Surgeon/s:</strong><br></td>
+            <td style="width: 50%; padding: 5px; border: 1px solid black;" colspan="2"><strong>Surgeon/s:</strong><br>$nbsp;</td>
         </tr>
     </table>
 </body>
