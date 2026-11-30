@@ -110,7 +110,13 @@
                         <td style="width: 30%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
                     </tr>
                     <tr>
-                        <td style="width: 60%; padding: 5px; border: 1px solid black;"><strong>Respiratory</strong></td>
+                        <td style="width: 60%; padding: 5px; border: 1px solid black;">
+                            <strong>Respiratory</strong><br>
+                            _Asthma       _URI<br>
+                            _Bronchitis   _SOB<br>
+                            _COPD         _Pneumonia<br>
+                            _Onthopnea
+                        </td>
                         <td style="width: 10%; padding: 5px; border: 1px solid black;">:Unremarkable</td>
                         <td style="width: 30%; padding: 5px; border: 1px solid black;">
                             Smoke: Y/N<br>
