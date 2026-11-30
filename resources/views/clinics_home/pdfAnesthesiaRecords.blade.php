@@ -78,7 +78,7 @@
         </div>
         @endif
     </div>
-    <table style="width: 100%; border-collapse: collapse; margin-top: 10px;">
+    <table style="width: 100%; border-collapse: collapse;">
         <tr>
             <td style="width: 50%; padding: 5px; border: 1px solid black; background-color: #000; color: #fff; text-align: center;" colspan="5">Anesthesia Record</td>
         </tr>
