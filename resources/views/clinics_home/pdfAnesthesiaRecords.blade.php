@@ -109,6 +109,16 @@
                         <td style="width: 10%; padding: 5px; border: 1px solid black;"><strong>Comment/s:</strong></td>
                         <td style="width: 30%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
                     </tr>
+                    <tr>
+                        <td style="width: 60%; padding: 5px; border: 1px solid black;"><strong>Respiratory</strong></td>
+                        <td style="width: 10%; padding: 5px; border: 1px solid black;">:Unremarkable</td>
+                        <td style="width: 30%; padding: 5px; border: 1px solid black;">
+                            Smoke: Y/N<br>
+                            If Yes, # of packs/years: <br>
+                            Alcohol: Y/N<br>
+                            Illegal Substance: Y/N
+                        </td>
+                    </tr>
                 </table>
             </td>
             <td colspan="3" style="width: 100%;">
