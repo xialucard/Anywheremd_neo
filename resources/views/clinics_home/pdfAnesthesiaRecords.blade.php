@@ -105,12 +105,12 @@
             <td colspan="2" style="width: 100%;">
                 <table style="width: 100%; border-collapse: collapse;">
                     <tr>
-                        <td style="width: 60%; padding: 5px; border: 1px solid black;"><strong>SYSTEM:</strong></td>
+                        <td style="width: 55%; padding: 5px; border: 1px solid black;"><strong>SYSTEM:</strong></td>
                         <td style="width: 10%; padding: 5px; border: 1px solid black;"><strong>Comment/s:</strong></td>
-                        <td style="width: 30%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
+                        <td style="width: 35%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
                     </tr>
                     <tr>
-                        <td style="width: 60%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                        <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
                             Respiratory<br>
                             _Asthma _URI<br>
                             _Bronchitis _SOB<br>
@@ -118,7 +118,7 @@
                             _Onthopnea
                         </td>
                         <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
-                        <td style="width: 30%; padding: 5px; border: 1px solid black;">
+                        <td style="width: 35%; padding: 5px; border: 1px solid black;">
                             Smoke: Y/N<br>
                             If Yes, # of packs/years: <br>
                             Alcohol: Y/N<br>
@@ -126,7 +126,7 @@
                         </td>
                     </tr>
                     <tr>
-                        <td style="width: 60%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                        <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
                             Cardiovascular<br>
                             _Hypertension _Infract<br>
                             _Ang ECF _Valvular<br>
@@ -135,7 +135,7 @@
                             _Murmur _Pacemaker Use
                         </td>
                         <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
-                        <td style="width: 30%; padding: 5px; border: 1px solid black;">
+                        <td style="width: 35%; padding: 5px; border: 1px solid black;">
                             OB History:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_NA<br>
                             LMP: <br>
                             Contraceptive Use: <br>
