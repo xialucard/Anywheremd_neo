@@ -111,7 +111,7 @@
                     </tr>
                     <tr>
                         <td style="width: 60%; padding: 5px; border: 1px solid black;">
-                            <strong>Respiratory</strong><br>
+                            Respiratory<br>
                             _Asthma _URI<br>
                             _Bronchitis _SOB<br>
                             _COPD _Pneumonia<br>
