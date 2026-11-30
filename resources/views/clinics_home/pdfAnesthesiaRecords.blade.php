@@ -106,8 +106,8 @@
                 <table style="width: 100%; border-collapse: collapse;">
                     <tr>
                         <td style="width: 60%; padding: 5px; border: 1px solid black;"><strong>SYSTEM:</strong></td>
-                        <td style="width: 20%; padding: 5px; border: 1px solid black;"><strong>Comment/s:</strong></td>
-                        <td style="width: 20%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
+                        <td style="width: 10%; padding: 5px; border: 1px solid black;"><strong>Comment/s:</strong></td>
+                        <td style="width: 30%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
                     </tr>
                 </table>
             </td>
