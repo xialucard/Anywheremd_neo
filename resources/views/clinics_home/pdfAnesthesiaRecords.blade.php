@@ -110,7 +110,7 @@
                         <td style="width: 30%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
                     </tr>
                     <tr>
-                        <td style="width: 60%; padding: 5px; border: 1px solid black;">
+                        <td style="width: 60%; padding: 5px; border: 1px solid black; vertical-align: top;">
                             Respiratory<br>
                             _Asthma _URI<br>
                             _Bronchitis _SOB<br>
@@ -125,6 +125,24 @@
                             Illegal Substance: Y/N
                         </td>
                     </tr>
+                    <tr>
+                        <td style="width: 60%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                            Cardiovascular<br>
+                            _Hypertension _Infract<br>
+                            _Ang ECF _Valvular<br>
+                            _Angina _Problem<br>
+                            _CHF _HRD<br>
+                            _Murmur _Pacemaker Use
+                        </td>
+                        <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
+                        <td style="width: 30%; padding: 5px; border: 1px solid black;">
+                            OB History:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_NA<br>
+                            LMP: <br>
+                            Contraceptive Use: <br>
+                            Others:
+                        </td>
+                    </tr>
+
                 </table>
             </td>
             <td colspan="3" style="width: 100%;">
