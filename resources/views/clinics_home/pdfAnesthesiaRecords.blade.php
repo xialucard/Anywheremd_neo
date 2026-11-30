@@ -102,7 +102,7 @@
             <td style="width: 50%; padding: 5px; border: 1px solid black; background-color: #000; color: #fff; text-align: left;" colspan="5">Preoperative Evaluation</td>
         </tr>
         <tr>
-            <td colspan="2" style="width: 100%;">
+            <td colspan="2" style="width: 100%; vertical-align: top;">
                 <table style="width: 100%; border-collapse: collapse;">
                     <tr>
                         <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>SYSTEM:</strong></td>
@@ -145,7 +145,7 @@
 
                 </table>
             </td>
-            <td colspan="3" style="width: 100%;">
+            <td colspan="3" style="width: 100%; vertical-align: top;">
                 <table style="width: 100%; border-collapse: collapse;">
                     <tr>
                         <td style="width: 65%; padding: 5px; border: 1px solid black;"><strong>BP:</strong><br>&nbsp;</td>
