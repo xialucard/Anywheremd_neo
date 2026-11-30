@@ -20,7 +20,7 @@
     <title>{{ 'hd_' . $datum->id . '-' . $datum->treatment_number }}.pdf</title>
     <style>
         body {
-            font-size:12pt;
+            font-size:8pt;
             font-family: Arial, Helvetica, sans-serif;
         }
         p {
