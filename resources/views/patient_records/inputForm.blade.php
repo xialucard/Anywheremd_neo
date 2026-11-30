@@ -3795,16 +3795,24 @@
           bookingObj = jQuery.parseJSON(data);
           // if(bookingObj.consultation.booking_type == 'Dialysis'){
             // alert($('#patient_records_id').val());
+            // alert($('#printLinkID').attr('href'));
+            // alert($('#printLinkHDSumID').attr('href'));
+            // alert($('#printLinkLabSumID').attr('href'));
             pdf_conso_id = consultation_id;
             // alert(pdf_conso_id);
             if(bookingObj.parent_consultation.id != '')
               pdf_conso_id = bookingObj.parent_consultation.id;
-            $('#patient_records_id').val(pdf_conso_id);
             $('#printLinkID').attr('href', $('#printLinkID').attr('href').replace($('#patient_records_id').val(), pdf_conso_id));
-            if($('#printLinkHDSumID').attr('href'))
+            // alert($('#printLinkID').attr('href'));
+            if($('#printLinkHDSumID').attr('href')){
               $('#printLinkHDSumID').attr('href', $('#printLinkHDSumID').attr('href').replace($('#patient_records_id').val(), pdf_conso_id));
-            if($('#printLinkLabSumID').attr('href'))
+              // alert($('#printLinkHDSumID').attr('href'));
+            }
+            if($('#printLinkLabSumID').attr('href')){
               $('#printLinkLabSumID').attr('href', $('#printLinkLabSumID').attr('href').replace($('#patient_records_id').val(), pdf_conso_id));
+              // alert($('#printLinkLabSumID').attr('href'));
+            }
+            $('#patient_records_id').val(pdf_conso_id);
             
           // }
             if(bookingObj.consultation.doctor.specialty.includes('Ophtha')){
