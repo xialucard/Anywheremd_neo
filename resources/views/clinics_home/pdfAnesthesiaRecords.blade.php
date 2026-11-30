@@ -105,7 +105,7 @@
             <td colspan="2" style="width: 100%; border: 1px solid black;">
                 <table style="width: 100%; border-collapse: collapse;">
                     <tr>
-                        <td style="width: 650%; padding: 5px; border: 1px solid black;"><strong>Height:</strong><br>&nbsp;</td>
+                        <td style="width: 65%; padding: 5px; border: 1px solid black;"><strong>Height:</strong><br>&nbsp;</td>
                         <td style="width: 35%; padding: 5px; border: 1px solid black;"><strong>Weight:</strong><br>&nbsp;</td>
                     </tr>
                 </table>
