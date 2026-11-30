@@ -166,6 +166,31 @@
                             &nbsp;
                         </td>
                     </tr>
+                    <tr>
+                        <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                            Neuromasculoskeletal<br>
+                            _CVA/Stroke/TIA _LOC<br>
+                            _Paresthesia _Paresthesia<br>
+                            _Paralysis _Seizure<br>
+                            _Headache
+                        </td>
+                        <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
+                        <td style="width: 35%; padding: 5px; border: 1px solid black;">
+                            &nbsp;
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                            Others<br>
+                            _Anemia<br>
+                            _Bleeding Tendency<br>
+                            _Hemophilia
+                        </td>
+                        <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
+                        <td style="width: 35%; padding: 5px; border: 1px solid black;">
+                            &nbsp;
+                        </td>
+                    </tr>
                 </table>
             </td>
             <td colspan="3" style="width: 100%; vertical-align: top;">
