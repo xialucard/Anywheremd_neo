@@ -105,8 +105,9 @@
             <td colspan="2" style="width: 100%;">
                 <table style="width: 100%; border-collapse: collapse;">
                     <tr>
-                        <td style="width: 65%; padding: 5px; border: 1px solid black;"><strong>Height:</strong><br>&nbsp;</td>
-                        <td style="width: 35%; padding: 5px; border: 1px solid black;"><strong>Weight:</strong><br>&nbsp;</td>
+                        <td style="width: 60%; padding: 5px; border: 1px solid black;"><strong>SYSTEM:</strong></td>
+                        <td style="width: 20%; padding: 5px; border: 1px solid black;"><strong>Comment/s:</strong></td>
+                        <td style="width: 20%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
                     </tr>
                 </table>
             </td>
