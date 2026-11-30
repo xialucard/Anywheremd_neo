@@ -101,6 +101,10 @@
         <tr>
             <td style="width: 50%; padding: 5px; border: 1px solid black; background-color: #000; color: #fff; text-align: left;" colspan="5">Preoperative Evaluation</td>
         </tr>
+        <tr>
+            <td width="50%">TEST</td>
+            <td width="50%">TEST</td>
+        </tr>
     </table>
 </body>
 
