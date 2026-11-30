@@ -150,7 +150,7 @@
                             _Vomiting _Jaundice
                         </td>
                         <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
-                        <td style="width: 35%; padding: 5px; border: 1px solid black;">
+                        <td style="width: 35%; padding: 5px; border: 1px solid black;" rowspan="4">
                             &nbsp;
                         </td>
                     </tr>
@@ -162,9 +162,6 @@
                             _TLDM _T2DM
                         </td>
                         <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
-                        <td style="width: 35%; padding: 5px; border: 1px solid black;">
-                            &nbsp;
-                        </td>
                     </tr>
                     <tr>
                         <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
@@ -175,9 +172,6 @@
                             _Headache
                         </td>
                         <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
-                        <td style="width: 35%; padding: 5px; border: 1px solid black;">
-                            &nbsp;
-                        </td>
                     </tr>
                     <tr>
                         <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
@@ -187,9 +181,6 @@
                             _Hemophilia
                         </td>
                         <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
-                        <td style="width: 35%; padding: 5px; border: 1px solid black;">
-                            &nbsp;
-                        </td>
                     </tr>
                 </table>
             </td>
