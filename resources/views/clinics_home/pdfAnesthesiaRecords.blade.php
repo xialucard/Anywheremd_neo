@@ -179,9 +179,8 @@
                                         APTT:                                    
                                     </td>
                                 </tr>
-                                
-
-                        </td>
+                            </table>        
+                       </td>
                     </tr>
                     <tr>
                         <td style="padding: 5px; border: 1px solid black; vertical-align: top;">
@@ -210,6 +209,27 @@
                             Neck ROM: _cm<br>
                             Others:                           
                         </td>
+                        <td style="border: 1px solid black; vertical-align: top;" colspan="5">
+                            <table style="width: 100%; border-collapse: collapse;">
+                                <tr>
+                                    <td style="width: 50%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                                        <strong>Medical Risk Assessment:</strong><br>
+                                        Cardio:______<br>
+                                        Pulmonary:______<br>
+                                        Others:______<br>
+                                        Done By:____________________M.D.<br>
+                                       
+                                    </td>
+                                    <td style="width: 50%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                                        <strong>Anesthetic Plan:</strong><br>
+                                        __GETA&nbsp;&nbsp;__GA-Regoinal<br>
+                                        __GA-IV&nbsp;&nbsp;__SAB<br>
+                                        __IV Sedation&nbsp;&nbsp;__Epidural
+                                    </td>
+                                    
+                                </tr>
+                            </table>        
+                       </td>
                     </tr>
                     <tr>
                         <td style="padding: 5px; border: 1px solid black; vertical-align: top;">
