@@ -239,6 +239,12 @@
                             _TLDM _T2DM
                         </td>
                         <td style="padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
+                        <td style="border: 1px solid black; vertical-align: top; text-align: center;" colspan="5">
+                            Anesthesia Preoperative Assessment Done By:<br>
+                            _____________________________M.D.<br>
+                            Signature over Printed Name<br>
+                            Date:____________________
+                        </td>
                     </tr>
                     <tr>
                         <td style="padding: 5px; border: 1px solid black; vertical-align: top;">
