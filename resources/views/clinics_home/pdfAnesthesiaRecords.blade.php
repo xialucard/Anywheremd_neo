@@ -255,6 +255,31 @@
                             _Headache
                         </td>
                         <td style="padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
+                        <td style="border: 1px solid black; vertical-align: top;" colspan="5">
+                            <strong>INTRAOPERATIVE</strong><br>
+                            <table style="width: 100%; border-collapse: collapse;">
+                                <tr>
+                                    <td style="width: 33.33%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                                        <strong>Anesthesia Technique</strong><br>
+                                        __GETA<br>
+                                        __GA-IV<br>
+                                        __IV Sedation<br>
+                                        __GA-Regional<br>
+                                        __Others
+                                    </td>
+                                    <td style="width: 33.33%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                                        <strong>Premedication/s</strong><br>
+                                        1.____________________<br>
+                                        2.____________________<br>
+                                        3.____________________<br>
+                                        4.____________________<br>
+                                    </td>
+                                    <td style="width: 33.33%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                                        <strong>Induction and Maintenance</strong><br>                                
+                                    </td>
+                                </tr>
+                            </table>        
+                       </td>
                     </tr>
                     <tr>
                         <td style="padding: 5px; border: 1px solid black; vertical-align: top;">
@@ -264,6 +289,39 @@
                             _Hemophilia
                         </td>
                         <td style="padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
+                        <td style="border: 1px solid black; vertical-align: top;" colspan="5">
+                            <strong>INTRAOPERATIVE</strong><br>
+                            <table style="width: 100%; border-collapse: collapse;">
+                                <tr>
+                                    <td style="width: 33.33%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                                        <strong>Medication/s</strong><br>
+                                        1.____________________<br>
+                                        2.____________________<br>
+                                        3.____________________<br>
+                                        4.____________________<br>
+                                        5.____________________<br>
+                                        6.____________________<br>
+                                    </td>
+                                    <td style="width: 33.33%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                                        <strong>O2</strong><br>
+                                        __Nasal Cannula @ ___<br>
+                                        __Face Mask<br>
+                                        __Orotracheal Tube<br>
+                                        __Nasotracheal Tube<br>
+                                    </td>
+                                    <td style="width: 33.33%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                                        <strong>Condition of Patient on Departure from OR</strong><br>
+                                        __Good<br>
+                                        __Fair<br>
+                                        __Poor<br>
+                                        __Guarded<br>
+                                        To<br>
+                                        __Recovery Room<br>
+                                        __May go home<br>                                
+                                    </td>
+                                </tr>
+                            </table>        
+                       </td>
                     </tr>
                 </table>
             </td>
