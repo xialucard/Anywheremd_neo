@@ -332,10 +332,54 @@
             <td style="padding: 5px; border: 1px solid black; background-color: #000; color: #fff; text-align: center;" colspan="43">&nbsp;</td>
         </tr>
         <tr>
-            <td style="width: 20%; padding: 5px; border: 1px solid black;">
+            <td style="width: 20%; padding: 5px; border: 1px solid black;" rowspan="2">
                 Time<br>
                 O2 (LPM)
             </td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+        </tr>
+        <tr>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
