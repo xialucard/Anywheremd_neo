@@ -217,7 +217,7 @@
                                         Cardio:______<br>
                                         Pulmonary:______<br>
                                         Others:______<br>
-                                        Done By:____________________M.D.<br>
+                                        Done By:_________________M.D.<br>
                                        
                                     </td>
                                     <td style="width: 50%; padding: 5px; border: 1px solid black; vertical-align: top;">
