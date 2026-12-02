@@ -105,9 +105,9 @@
             <td colspan="5" style="width: 100%; vertical-align: top;">
                 <table style="width: 100%; border-collapse: collapse;">
                     <tr>
-                        <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>SYSTEM:</strong></td>
+                        <td style="width: 15%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>SYSTEM:</strong></td>
                         <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>Comment/s:</strong></td>
-                        <td style="width: 30%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
+                        <td style="width: 25%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>Personal/Social History:</strong></td>
                         <td style="width: 25%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="2">
                             <strong>Preoperative Vital Signs:</strong><br>
                             BP: __/__<br>
