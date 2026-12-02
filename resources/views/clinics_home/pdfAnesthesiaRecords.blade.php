@@ -758,7 +758,7 @@
                 Anes End:<br><br>
                 OR Start:<br><br>
                 OR End:<br><br>
-                X-Anes Start:<br><br>
+                X-Anes&nbsp;Start:<br><br>
                 _OR Start:<br><br>
                 _OR End:<br><br>
 
