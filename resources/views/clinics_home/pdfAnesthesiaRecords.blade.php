@@ -771,7 +771,7 @@
                 <br><br><br>120
                 <br><br><br><br>800
                 <br><br><br>60
-                <br><br><br>60
+                <br><br><br><br>60
                 <br><br><br><br>40
                 <br><br><br>20
             </td>
