@@ -158,7 +158,7 @@
                             Contraceptive Use: <br>
                             Others:
                         </td>
-                        <td style="vertical-align: top;" colspan="5">
+                        <td style="border: 1px solid black; vertical-align: top;" colspan="5">
                             <strong>Diagnostics:</strong><br>
                             <table style="width: 100%; border-collapse: collapse;">
                                 <tr>
