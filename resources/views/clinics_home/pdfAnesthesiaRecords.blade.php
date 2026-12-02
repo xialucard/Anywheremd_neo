@@ -747,7 +747,7 @@
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
         </tr>
         <tr>
-            <td style="width: 15%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">
+            <td style="width: 12%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">
                 Baseline<br>
                 Vitals Signs:<br><br>
                 BP<br>
@@ -763,7 +763,7 @@
                 _OR End:<br><br>
 
             </td>
-            <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">&nbsp;</td>
+            <td style="width: 8%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
