@@ -1119,6 +1119,7 @@
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
         </tr>
         <tr>
+            <td style="padding: 5px; border: 1px solid black; vertical-align: bottom;" rowspan="2">120</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
