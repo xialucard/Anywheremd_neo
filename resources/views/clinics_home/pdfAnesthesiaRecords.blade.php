@@ -152,18 +152,19 @@
                         <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
                         <td style="width: 35%; padding: 5px; border: 1px solid black;" rowspan="4">
                             Physincal Exam:<br>
-                            General Appearance: _E/N<br>
-                            Skin/HEENT: _E/N<br>
-                            Chest/Lungs: _E/N<br>
-                            Cardiovascular: _E/N<br>
-                            Respiratory: _E/N<br>
-                            Abdomen: _E/N<br>
-                            Extremities: _E/N<br>
+                            General Appearance:&nbsp;_E/N<br>
+                            Skin/HEENT:&nbsp;_E/N<br>
+                            Chest/Lungs:&nbsp;_E/N<br>
+                            Cardiovascular:&nbsp;_E/N<br>
+                            Respiratory:&nbsp;_E/N<br>
+                            Abdomen:&nbsp;_E/N<br>
+                            Extremities:&nbsp;_E/N<br>
                             Airway:<br>
                             Malimpati: 1 2 3 4 <br>
-                            Teeth: _Complete<br>
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Incomplete<br>
-                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Edentulous<br>
+                            Teeth:<br>
+                            _Complete<br>
+                            _Incomplete<br>
+                            _Edentulous<br>
                             TM Distance: _cm<br>
                             Neck ROM: _cm<br>
                             Others:                           
