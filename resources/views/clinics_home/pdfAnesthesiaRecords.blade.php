@@ -150,7 +150,7 @@
                             _Vomiting _Jaundice
                         </td>
                         <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
-                        <td style="width: 35%; padding: 5px; border: 1px solid black;" rowspan="4">
+                        <td style="width: 35%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="4">
                             Physincal Exam:<br>
                             General Appearance:&nbsp;_E/N<br>
                             Skin/HEENT:&nbsp;_E/N<br>
