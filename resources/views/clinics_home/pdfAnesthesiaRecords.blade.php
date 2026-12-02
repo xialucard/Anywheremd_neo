@@ -269,10 +269,10 @@
                                     </td>
                                     <td style="width: 33.33%; padding: 5px; border: 1px solid black; vertical-align: top;">
                                         <strong>Premedication/s</strong><br>
-                                        1.____________________<br>
-                                        2.____________________<br>
-                                        3.____________________<br>
-                                        4.____________________<br>
+                                        1.<br>
+                                        2.<br>
+                                        3.<br>
+                                        4.<br>
                                     </td>
                                     <td style="width: 33.33%; padding: 5px; border: 1px solid black; vertical-align: top;">
                                         <strong>Induction and Maintenance</strong><br>                                
@@ -295,12 +295,12 @@
                                 <tr>
                                     <td style="width: 33.33%; padding: 5px; border: 1px solid black; vertical-align: top;">
                                         <strong>Medication/s</strong><br>
-                                        1.____________________<br>
-                                        2.____________________<br>
-                                        3.____________________<br>
-                                        4.____________________<br>
-                                        5.____________________<br>
-                                        6.____________________<br>
+                                        1.<br>
+                                        2.<br>
+                                        3.<br>
+                                        4.<br>
+                                        5.<br>
+                                        6.<br>
                                     </td>
                                     <td style="width: 33.33%; padding: 5px; border: 1px solid black; vertical-align: top;">
                                         <strong>O2</strong><br>
@@ -325,14 +325,7 @@
                     </tr>
                 </table>
             </td>
-            {{-- <td colspan="3" style="width: 100%; vertical-align: top;">
-                <table style="width: 100%; border-collapse: collapse;">
-                    <tr>
-                        <td style="width: 65%; padding: 5px; border: 1px solid black;"><strong>BP:</strong><br>&nbsp;</td>
-                        <td style="width: 35%; padding: 5px; border: 1px solid black;"><strong>PR:</strong><br>&nbsp;</td>
-                    </tr>
-                </table>
-            </td> --}}
+            
         </tr>
     </table>
 </body>
