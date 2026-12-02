@@ -109,10 +109,10 @@
                         <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>Comment/s:</strong></td>
                         <td style="width: 30%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
                         <td style="width: 25%; padding: 5px; border: 1px solid black;"><strong>Preoperative Vital Signs:</strong></td>
-                        <td style="width: 5%; padding: 5px; border: 1px solid black;"><strong>Height:</strong></td>
-                        <td style="width: 5%; padding: 5px; border: 1px solid black;"><strong>Weight:</strong></td>
-                        <td style="width: 5%; padding: 5px; border: 1px solid black;"><strong>BMI:</strong></td>
-                        <td style="width: 5%; padding: 5px; border: 1px solid black;"><strong>NPO:</strong></td>
+                        <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>Height:</strong></td>
+                        <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>Weight:</strong></td>
+                        <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>BMI:</strong></td>
+                        <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>NPO:</strong></td>
                         
                     </tr>
                     <tr>
