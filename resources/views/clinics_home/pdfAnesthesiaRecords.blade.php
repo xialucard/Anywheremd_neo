@@ -108,7 +108,7 @@
                         <td style="width: 20%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>SYSTEM:</strong></td>
                         <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>Comment/s:</strong></td>
                         <td style="width: 30%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
-                        <td style="width: 25%; padding: 5px; border: 1px solid black;" rowspan="2">
+                        <td style="width: 25%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="2">
                             <strong>Preoperative Vital Signs:</strong><br>
                             BP: __/__<br>
                             PR: __BPM<br>
