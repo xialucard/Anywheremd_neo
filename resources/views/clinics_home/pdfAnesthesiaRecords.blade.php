@@ -765,6 +765,8 @@
             </td>
             <td style="width: 8%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">
                 <br><br><br>200
+                <br><br><br>180
+                <br><br><br>160
             </td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
