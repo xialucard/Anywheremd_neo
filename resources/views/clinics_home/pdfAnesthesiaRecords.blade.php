@@ -129,7 +129,7 @@
                             _Onthopnea
                         </td>
                         <td style="padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
-                        <td style="padding: 5px; border: 1px solid black;">
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">
                             Smoke: Y/N<br>
                             If Yes, # of packs/years: <br>
                             Alcohol: Y/N<br>
@@ -152,7 +152,7 @@
                             _Murmur _Pacemaker Use
                         </td>
                         <td style="padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
-                        <td style="padding: 5px; border: 1px solid black;">
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">
                             OB History:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_NA<br>
                             LMP: <br>
                             Contraceptive Use: <br>
