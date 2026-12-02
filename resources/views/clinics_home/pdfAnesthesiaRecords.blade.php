@@ -763,9 +763,7 @@
                 _OR End:<br><br>
 
             </td>
-            <td style="width: 8%; padding: 5px; border: 1px solid black; vertical-align: bottom;" rowspan="2">
-                200
-            </td>
+            <td style="width: 8%; padding: 5px; border: 1px solid black; vertical-align: bottom;" rowspan="2">200</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
@@ -942,51 +940,7 @@
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
         </tr>
         <tr>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
-        </tr>
-        <tr>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black; vertical-align: bottom;" rowspan="2">160</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
@@ -1031,6 +985,50 @@
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black; vertical-align: bottom;" rowspan="2">140</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
