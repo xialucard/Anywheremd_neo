@@ -763,17 +763,8 @@
                 _OR End:<br><br>
 
             </td>
-            <td style="width: 8%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">
-                <br><br><br>200
-                <br><br><br>180
-                <br><br><br>160
-                <br><br><br>140
-                <br><br><br>120
-                <br><br><br>>800
-                <br><br><br>60
-                <br><br><br>60
-                <br><br><br>40
-                <br><br><br>20
+            <td style="width: 8%; padding: 5px; border: 1px solid black; vertical-align: bottom;" rowspan="2">
+                200
             </td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
@@ -819,7 +810,7 @@
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
         </tr>
         <tr>
-            <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
+            <td style="padding: 5px; border: 1px solid black; vertical-align: bottom;">180</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
