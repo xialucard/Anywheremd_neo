@@ -332,7 +332,7 @@
             <td style="padding: 5px; border: 1px solid black; background-color: #000; color: #fff; text-align: center;" colspan="43">&nbsp;</td>
         </tr>
         <tr>
-            <td style="width: 20%; padding: 5px; border: 1px solid black;" rowspan="2">
+            <td style="width: 20%; padding: 5px; border: 1px solid black;" rowspan="2" colspan="2">
                 Time<br>
                 O2 (LPM)
             </td>
@@ -424,7 +424,7 @@
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
         </tr>
         <tr>
-            <td style="width: 20%; padding: 5px; border: 1px solid black;">
+            <td style="width: 20%; padding: 5px; border: 1px solid black;" colspan="2">
                 Sevoflurane
             </td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
@@ -471,7 +471,7 @@
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
         </tr>
         <tr>
-            <td style="width: 20%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="3">
+            <td style="width: 20%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="3" colspan="2">
                 Fluids
             </td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
@@ -606,7 +606,7 @@
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
         </tr>
         <tr>
-            <td style="width: 20%; padding: 5px; border: 1px solid black; vertical-align: top;">
+            <td style="width: 20%; padding: 5px; border: 1px solid black; vertical-align: top;" colspan="2">
                 SPO2
             </td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
