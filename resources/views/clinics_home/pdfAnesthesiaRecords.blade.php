@@ -121,21 +121,21 @@
                         <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>NPO:</strong></td>
                     </tr>
                     <tr>
-                        <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">
                             Respiratory<br>
                             _Asthma _URI<br>
                             _Bronchitis _SOB<br>
                             _COPD _Pneumonia<br>
                             _Onthopnea
                         </td>
-                        <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
-                        <td style="width: 35%; padding: 5px; border: 1px solid black;">
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
+                        <td style="padding: 5px; border: 1px solid black;">
                             Smoke: Y/N<br>
                             If Yes, # of packs/years: <br>
                             Alcohol: Y/N<br>
                             Illegal Substance: Y/N
                         </td>
-                        <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;" colspan="4">
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;" colspan="4">
                             <strong>Allergies:</strong><br>
                             ____Medications:___________<br>
                             ____Food:__________________<br>
@@ -143,7 +143,7 @@
                         </td>
                     </tr>
                     <tr>
-                        <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">
                             Cardiovascular<br>
                             _Hypertension _Infract<br>
                             _Ang ECF _Valvular<br>
@@ -151,8 +151,8 @@
                             _CHF _HRD<br>
                             _Murmur _Pacemaker Use
                         </td>
-                        <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
-                        <td style="width: 35%; padding: 5px; border: 1px solid black;">
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
+                        <td style="padding: 5px; border: 1px solid black;">
                             OB History:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_NA<br>
                             LMP: <br>
                             Contraceptive Use: <br>
@@ -160,14 +160,14 @@
                         </td>
                     </tr>
                     <tr>
-                        <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">
                             Hepatic/Gastrointestinal<br>
                             _Diarhea _Ulcer<br>
                             _GERD _Bowel Obstruction<br>
                             _Vomiting _Jaundice
                         </td>
-                        <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
-                        <td style="width: 35%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="4">
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="4">
                             Physincal Exam:<br>
                             General Appearance:&nbsp;_E/N<br>
                             Skin/HEENT:&nbsp;_E/N<br>
@@ -188,32 +188,32 @@
                         </td>
                     </tr>
                     <tr>
-                        <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">
                             Renal/Endocrine<br>
                             _CKD _Hyperthyroidism<br>
                             _AKI _Hypothyroidism<br>
                             _TLDM _T2DM
                         </td>
-                        <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
                     </tr>
                     <tr>
-                        <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">
                             Neuromasculoskeletal<br>
                             _CVA/Stroke/TIA _LOC<br>
                             _Paresthesia _Paresthesia<br>
                             _Paralysis _Seizure<br>
                             _Headache
                         </td>
-                        <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
                     </tr>
                     <tr>
-                        <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">
                             Others<br>
                             _Anemia<br>
                             _Bleeding Tendency<br>
                             _Hemophilia
                         </td>
-                        <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;">:Unremarkable</td>
                     </tr>
                 </table>
             </td>
