@@ -653,7 +653,7 @@
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
         </tr>
         <tr>
-            <td style="width: 20%; padding: 5px; border: 1px solid black; vertical-align: top;">
+            <td style="width: 20%; padding: 5px; border: 1px solid black; vertical-align: top;" colspan="2">
                 ECG
             </td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
@@ -700,7 +700,7 @@
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
         </tr>
         <tr>
-            <td style="width: 20%; padding: 5px; border: 1px solid black; vertical-align: top;">
+            <td style="width: 20%; padding: 5px; border: 1px solid black; vertical-align: top;" colspan="2">
                 ETCO2
             </td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
@@ -747,7 +747,7 @@
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
         </tr>
         <tr>
-            <td style="width: 20%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">
+            <td style="width: 20%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22" colspan="2">
                 ETCO2
             </td>
             <td style="padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">&nbsp;</td>
