@@ -108,12 +108,17 @@
                         <td style="width: 20%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>SYSTEM:</strong></td>
                         <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>Comment/s:</strong></td>
                         <td style="width: 30%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
-                        <td style="width: 25%; padding: 5px; border: 1px solid black;"><strong>Preoperative Vital Signs:</strong></td>
+                        <td style="width: 25%; padding: 5px; border: 1px solid black;" rowspan="2">
+                            <strong>Preoperative Vital Signs:</strong><br>
+                            BP: __/__<br>
+                            PR: __BPM<br>
+                            RR: __CPM<br>
+                            SPO2: __% at __<br>  
+                        </td>
                         <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>Height:</strong></td>
                         <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>Weight:</strong></td>
                         <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>BMI:</strong></td>
                         <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>NPO:</strong></td>
-                        
                     </tr>
                     <tr>
                         <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
@@ -129,6 +134,12 @@
                             If Yes, # of packs/years: <br>
                             Alcohol: Y/N<br>
                             Illegal Substance: Y/N
+                        </td>
+                        <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;" colspan="4">
+                            <strong>Allergies:</strong><br>
+                            ____Medications:___________<br>
+                            ____Food:__________________<br>
+                            ____Others:________________<br>
                         </td>
                     </tr>
                     <tr>
