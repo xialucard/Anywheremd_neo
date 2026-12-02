@@ -748,7 +748,20 @@
         </tr>
         <tr>
             <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">
-                ETCO2
+                Baseline<br>
+                Vitals Signs:<br><br>
+                BP<br>
+                PR<br>
+                RR<br>
+                SpO2<br><br>
+                Anes Start:<br><br>
+                Anes End:<br><br>
+                OR Start:<br><br>
+                OR End:<br><br>
+                X-Anes Start:<br><br>
+                _OR Start:<br><br>
+                _OR End:<br><br>
+
             </td>
             <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
