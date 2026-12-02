@@ -138,7 +138,7 @@
                         <td style="padding: 5px; border: 1px solid black; vertical-align: top;" colspan="4">
                             <strong>Allergies:</strong><br>
                             ____Medications:___________<br>
-                            ____Food:__________________<br>
+                            ____Food:_________________<br>
                             ____Others:________________<br>
                         </td>
                     </tr>
@@ -157,6 +157,30 @@
                             LMP: <br>
                             Contraceptive Use: <br>
                             Others:
+                        </td>
+                        <td style="padding: 5px; border: 1px solid black; vertical-align: top;" colspan="5">
+                            <strong>Diagnostics:</strong><br>
+                            <table style="width: 100%; border-collapse: collapse;">
+                                <tr>
+                                    <td style="width: 33.33%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                                        HGB:<br>
+                                        HCT:<br>
+                                        Platelets:<br>
+                                    </td>
+                                    <td style="width: 33.33%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                                        ECG:<br>
+                                        CXR:<br>
+                                    </td>
+                                    <td style="width: 33.33%; padding: 5px; border: 1px solid black; vertical-align: top;">
+                                        Bleeding Parameters:<br>
+                                        PT:<br>
+                                        PA:<br>
+                                        INR:<br>
+                                        APTT:                                    
+                                    </td>
+                                </tr>
+                                
+
                         </td>
                     </tr>
                     <tr>
