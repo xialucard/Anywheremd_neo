@@ -747,10 +747,10 @@
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
         </tr>
         <tr>
-            <td style="width: 15%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">
+            <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">
                 ETCO2
             </td>
-            <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">&nbsp;</td>
+            <td style="width: 10%; padding: 5px; border: 1px solid black; vertical-align: top;" rowspan="22">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
             <td style="padding: 5px; border: 1px solid black;">&nbsp;</td>
