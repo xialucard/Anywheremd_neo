@@ -105,9 +105,15 @@
             <td colspan="2" style="width: 100%; vertical-align: top;">
                 <table style="width: 100%; border-collapse: collapse;">
                     <tr>
-                        <td style="width: 40%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>SYSTEM:</strong></td>
+                        <td style="width: 20%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>SYSTEM:</strong></td>
                         <td style="width: 5%; padding: 5px; border: 1px solid black; vertical-align: top;"><strong>Comment/s:</strong></td>
-                        <td style="width: 55%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
+                        <td style="width: 30%; padding: 5px; border: 1px solid black;"><strong>Personal/Social History:</strong></td>
+                        <td style="width: 25%; padding: 5px; border: 1px solid black;"><strong>Preoperative Vital Signs:</strong></td>
+                        <td style="width: 5%; padding: 5px; border: 1px solid black;"><strong>Height:</strong></td>
+                        <td style="width: 5%; padding: 5px; border: 1px solid black;"><strong>Weight:</strong></td>
+                        <td style="width: 5%; padding: 5px; border: 1px solid black;"><strong>BMI:</strong></td>
+                        <td style="width: 5%; padding: 5px; border: 1px solid black;"><strong>NPO:</strong></td>
+                        
                     </tr>
                     <tr>
                         <td style="width: 55%; padding: 5px; border: 1px solid black; vertical-align: top;">
@@ -168,7 +174,6 @@
                             TM Distance: _cm<br>
                             Neck ROM: _cm<br>
                             Others:                           
-                                
                         </td>
                     </tr>
                     <tr>
@@ -201,14 +206,14 @@
                     </tr>
                 </table>
             </td>
-            <td colspan="3" style="width: 100%; vertical-align: top;">
+            {{-- <td colspan="3" style="width: 100%; vertical-align: top;">
                 <table style="width: 100%; border-collapse: collapse;">
                     <tr>
                         <td style="width: 65%; padding: 5px; border: 1px solid black;"><strong>BP:</strong><br>&nbsp;</td>
                         <td style="width: 35%; padding: 5px; border: 1px solid black;"><strong>PR:</strong><br>&nbsp;</td>
                     </tr>
                 </table>
-            </td>
+            </td> --}}
         </tr>
     </table>
 </body>
