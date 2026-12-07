@@ -104,6 +104,23 @@
                 <strong>Time Out:</strong>
             </td>
         </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;">
+                <strong>Airway Upon Admission:</strong><br>
+                __ Nasal Cannula<br>
+                __ 02 Face Mask<br>
+                __ Oral Airway<br>
+                __ Nasal Airway<br>
+                __ Others:
+            </td>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">
+                <strong>Condition Upon Admission:</strong><br>
+                __ Comfortable&nbsp;&nbsp;&nbsp;__ Restless&nbsp;&nbsp;&nbsp;&nbsp;__ In Pain&nbsp;&nbsp;&nbsp;__ Others:<br>
+                <strong>Accompanied to PACU by:</strong><br>
+                Anesthetic Technique:<br>
+                Procedure Performed:<br>
+            </td>
+        </tr>
     </table>
 </body>
 
