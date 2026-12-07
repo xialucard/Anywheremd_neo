@@ -113,12 +113,17 @@
                 __ Nasal Airway<br>
                 __ Others:
             </td>
-            <td style="padding: 5px; border: 1px solid black;" colspan="2">
+            <td style="padding: 5px; border: 1px solid black; vertical-align: top;" colspan="2">
                 <strong>Condition Upon Admission:</strong><br>
                 __ Comfortable&nbsp;&nbsp;&nbsp;__ Restless&nbsp;&nbsp;&nbsp;&nbsp;__ In Pain&nbsp;&nbsp;&nbsp;__ Others:<br>
                 <strong>Accompanied to PACU by:</strong><br>
                 Anesthetic Technique:<br>
                 Procedure Performed:<br>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="3">
+                <strong>Initial Vital Signs:</strong>&nbpsp;&nbsp;&nbsp;BP: ________&nbsp;&nbsp;&nbsp;PR: ________&nbsp;&nbsp;&nbsp;RR: ________&nbsp;&nbsp;&nbsp;Temp: ________&nbsp;&nbsp;&nbsp;SPO2: ________
             </td>
         </tr>
     </table>
