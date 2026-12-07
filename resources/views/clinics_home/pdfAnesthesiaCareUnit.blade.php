@@ -138,27 +138,68 @@
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black;" colspan="2">Complete block – Unable to move feet and knees</td>
-            <td style="padding: 5px; border: 1px solid black;">1</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">1</td>
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black;" colspan="2">Almost complete block – Able to move feet only</td>
-            <td style="padding: 5px; border: 1px solid black;">2</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">2</td>
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black;" colspan="2">Partial block – Just able to move knees</td>
-            <td style="padding: 5px; border: 1px solid black;">3</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">3</td>
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black;" colspan="2">Detectable weakness of hip flexion (In between 3 & 5)</td>
-            <td style="padding: 5px; border: 1px solid black;">4</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">4</td>
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black;" colspan="2">No detectable weakness of hip flexion while supine</td>
-            <td style="padding: 5px; border: 1px solid black;">5</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">5</td>
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black;" colspan="2">Able to perform partial knee bend</td>
-            <td style="padding: 5px; border: 1px solid black;">6</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">6</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;" colspan="3">
+                <strong>ALDRETE SCORE</strong>
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">
+                <strong>Activity</strong>
+            </td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">
+                <strong>RESPIRATION</strong>
+            </td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">
+                <strong>CIRCULATION</strong>
+            </td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">
+                <strong>CONSCIOUSNESS</strong>
+            </td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">
+                <strong>O2 SATURATION</strong>
+            </td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black; text-align: right;" colspan="2">
+                <strong>Total</strong>
+            </td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">&nbsp;</td>
         </tr>
     </table>
 </body>
