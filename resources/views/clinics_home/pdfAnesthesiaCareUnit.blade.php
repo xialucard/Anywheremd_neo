@@ -83,15 +83,11 @@
             <td style="width: 50%; padding: 5px; border: 1px solid black;">
                 <strong>Surgeon:</strong><br>
             </td>
-            <td style="width: 50%; padding: 5px; border: 1px solid black;" colspan="2">
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">
                 <strong>Anesthesiologist:</strong><br>
             </td>
         </tr>
-        <tr>
-            <td style="width: 50%; padding: 5px; border: 1px solid black;" rowspan="2">
-                &nbsp;
-            </td>
-        </tr>
+       
         <tr>
             <td style="width: 25%; padding: 5px; border: 1px solid black;">
                 <strong>Scrub Nurse:</strong><br>
@@ -106,6 +102,11 @@
             </td>
             <td style="width: 25%; padding: 5px; border: 1px solid black;">
                 <strong>Time Out:</strong><br>
+            </td>
+        </tr>
+         <tr>
+            <td style="width: 50%; padding: 5px; border: 1px solid black;" rowspan="2">
+                &nbsp;
             </td>
         </tr>
     </table>
