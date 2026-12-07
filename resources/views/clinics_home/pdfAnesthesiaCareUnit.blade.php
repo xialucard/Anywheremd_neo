@@ -81,34 +81,31 @@
     <table style="width: 100%; border-collapse: collapse;">
         <tr>
             <td style="width: 40%; padding: 5px; border: 1px solid black;">
-                <strong>Surgeon:</strong><br>
+                <strong>Surgeon:</strong>
             </td>
             <td style="padding: 5px; border: 1px solid black;" colspan="2">
-                <strong>Anesthesiologist:</strong><br>
+                <strong>Anesthesiologist:</strong>
             </td>
         </tr>
         <tr>
-            <td style="padding: 5px; border: 1px solid black;" rowspan="3">
-                &nbsp;
-            </td>
+            <td style="padding: 5px; border: 1px solid black;" rowspan="2">&nbsp;</td>
         </tr>
         <tr>
             <td style="width: 30%; padding: 5px; border: 1px solid black;">
-                <strong>Scrub Nurse:</strong><br>
+                <strong>Scrub Nurse:</strong>
             </td>
             <td style="width: 30%; padding: 5px; border: 1px solid black;">
-                <strong>Circulating Nurse:</strong><br>
+                <strong>Circulating Nurse:</strong>
             </td>
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black;">
-                <strong>Time In:</strong><br>
+                <strong>Time In:</strong>
             </td>
             <td style="padding: 5px; border: 1px solid black;">
-                <strong>Time Out:</strong><br>
+                <strong>Time Out:</strong>
             </td>
         </tr>
-        
     </table>
 </body>
 
