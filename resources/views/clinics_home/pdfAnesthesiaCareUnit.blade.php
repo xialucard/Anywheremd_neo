@@ -87,8 +87,8 @@
                 <strong>Anesthesiologist:</strong><br>
             </td>
         </tr>
-         <tr>
-            <td style="padding: 5px; border: 1px solid black;" rowspan="2">
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" rowspan="3">
                 &nbsp;
             </td>
         </tr>
