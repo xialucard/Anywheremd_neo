@@ -89,8 +89,6 @@
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black;" rowspan="2">&nbsp;</td>
-        </tr>
-        <tr>
             <td style="width: 30%; padding: 5px; border: 1px solid black;">
                 <strong>Scrub Nurse:</strong>
             </td>
