@@ -123,7 +123,7 @@
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black;" colspan="3">
-                <strong>Initial Vital Signs:</strong>&nbsp;&nbsp;&nbsp;BP: ________&nbsp;&nbsp;&nbsp;PR: ________&nbsp;&nbsp;&nbsp;RR: ________&nbsp;&nbsp;&nbsp;Temp: ________&nbsp;&nbsp;&nbsp;SPO2: ________
+                <strong>Initial Vital Signs:</strong>&nbsp;&nbsp;&nbsp;BP: ______&nbsp;&nbsp;&nbsp;PR: ______&nbsp;&nbsp;&nbsp;RR: ______&nbsp;&nbsp;&nbsp;Temp: ______&nbsp;&nbsp;&nbsp;SPO2: ______
             </td>
         </tr>
     </table>
