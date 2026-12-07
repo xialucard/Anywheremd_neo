@@ -80,7 +80,7 @@
     </div>
     <table style="width: 100%; border-collapse: collapse;">
         <tr>
-            <td style="width: 50%; padding: 5px; border: 1px solid black;">
+            <td style="width: 30%; padding: 5px; border: 1px solid black;">
                 <strong>Surgeon:</strong><br>
             </td>
             <td style="padding: 5px; border: 1px solid black;" colspan="2">
@@ -93,10 +93,10 @@
             </td>
         </tr>
         <tr>
-            <td style="width: 25%; padding: 5px; border: 1px solid black;">
+            <td style="width: 35%; padding: 5px; border: 1px solid black;">
                 <strong>Scrub Nurse:</strong><br>
             </td>
-            <td style="width: 25%; padding: 5px; border: 1px solid black;">
+            <td style="width: 35%; padding: 5px; border: 1px solid black;">
                 <strong>Circulating Nurse:</strong><br>
             </td>
         </tr>
