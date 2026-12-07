@@ -261,6 +261,37 @@
             </td>
             <td style="padding: 5px; border: 1px solid black; text-align: center;">&nbsp;</td>
         </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;" colspan="3">
+                <strong>A MINIMUM TOTAL SCORE OF 8 IS REQUIRED FOR DISCHARGE.</strong>
+            </td>
+        </tr>
+    </table>
+    <table style="width: 100%; border-collapse: collapse; margin-top: 10px;">
+        <tr>
+            <td style="width:20%; padding: 5px; border: 1px solid black; text-align: center;">No Pain<br>1</td>
+            <td style="width:20%; padding: 5px; border: 1px solid black; text-align: center;">Mild Pain<br>2</td>
+            <td style="width:20%; padding: 5px; border: 1px solid black; text-align: center;">Moderate Pain<br>3</td>
+            <td style="width:20%; padding: 5px; border: 1px solid black; text-align: center;">Severe Pain<br>4</td>
+            <td style="width:20%; padding: 5px; border: 1px solid black; text-align: center;">Worst Pain<br>5</td>
+        </tr>
+    </table>
+    <table style="width: 100%; border-collapse: collapse; margin-top: 10px;">
+        <tr>
+            <td style="width:25%; padding: 5px; border: 1px solid black; text-align: center;"><strong>Patient Name</strong></td>
+            <td style="width:25%; padding: 5px; border: 1px solid black; text-align: center;"><strong>Last Name:</strong></td>
+            <td style="width:25%; padding: 5px; border: 1px solid black; text-align: center;"><strong>First Name:</strong></td>
+            <td style="width:25%; padding: 5px; border: 1px solid black; text-align: center;"><strong>Middle Name:</strong></td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;" colspan="4"><strong>Attending Physician:</strong></td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;"><strong>Room Number:</strong></td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;"><strong>Hospital Number:</strong></td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;"><strong>Age/Gender:</strong></td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;"><strong>BOD:</strong></td>
+        </tr>
     </table>
 </body>
 
