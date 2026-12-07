@@ -167,9 +167,21 @@
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black;" colspan="2">
-                <strong>Activity</strong>
+                <strong>ACTIVITY</strong>
             </td>
             <td style="padding: 5px; border: 1px solid black; text-align: center;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">Able to move 4 extremities voluntarily or on command</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">2</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">Able to move 2 extremities voluntarily or on command</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">1</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">Unable to control or move extremities</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">0</td>
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black;" colspan="2">
@@ -178,10 +190,34 @@
             <td style="padding: 5px; border: 1px solid black; text-align: center;">&nbsp;</td>
         </tr>
         <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">Able to do deep breathing or cough freely</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">2</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">Dyspneic, shallow, or limited breathing</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">1</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">Apneic</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">0</td>
+        </tr>
+        <tr>
             <td style="padding: 5px; border: 1px solid black;" colspan="2">
                 <strong>CIRCULATION</strong>
             </td>
             <td style="padding: 5px; border: 1px solid black; text-align: center;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">BP < 20% pre-anesthesia level</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">2</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">BP 20-50% pre-anesthesia level</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">1</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">BP >50% pre-anesthesia level</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">0</td>
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black;" colspan="2">
@@ -190,10 +226,34 @@
             <td style="padding: 5px; border: 1px solid black; text-align: center;">&nbsp;</td>
         </tr>
         <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">Fully awake</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">2</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">Arousable on calling</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">1</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">Not responding</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">0</td>
+        </tr>
+        <tr>
             <td style="padding: 5px; border: 1px solid black;" colspan="2">
                 <strong>O2 SATURATION</strong>
             </td>
             <td style="padding: 5px; border: 1px solid black; text-align: center;">&nbsp;</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">Able to maintain O2 saturation => 94% at room air</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">2</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">Needs O2 inhalation to maintain O2 saturation > 90%</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">1</td>
+        </tr>
+        <tr>
+            <td style="padding: 5px; border: 1px solid black;" colspan="2">O2 saturation < 90% even with O2 supplementation</td>
+            <td style="padding: 5px; border: 1px solid black; text-align: center;">0</td>
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black; text-align: right;" colspan="2">
