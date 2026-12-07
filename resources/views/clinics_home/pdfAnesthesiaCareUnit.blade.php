@@ -278,19 +278,19 @@
     </table>
     <table style="width: 100%; border-collapse: collapse; margin-top: 10px;">
         <tr>
-            <td style="width:25%; padding: 5px; border: 1px solid black; text-align: center;"><strong>Patient Name</strong></td>
-            <td style="width:25%; padding: 5px; border: 1px solid black; text-align: center;"><strong>Last Name:</strong></td>
-            <td style="width:25%; padding: 5px; border: 1px solid black; text-align: center;"><strong>First Name:</strong></td>
-            <td style="width:25%; padding: 5px; border: 1px solid black; text-align: center;"><strong>Middle Name:</strong></td>
+            <td style="width:25%; padding: 5px; border: 1px solid black;"><strong>Patient Name</strong></td>
+            <td style="width:25%; padding: 5px; border: 1px solid black;"><strong>Last Name:</strong>{{ $datum->patient->last_name }}</td>
+            <td style="width:25%; padding: 5px; border: 1px solid black;"><strong>First Name:</strong>{{ $datum->patient->first_name }}</td>
+            <td style="width:25%; padding: 5px; border: 1px solid black;"><strong>Middle Name:</strong>{{ $datum->patient->middle_name }}</td>
         </tr>
         <tr>
             <td style="padding: 5px; border: 1px solid black; text-align: center;" colspan="4"><strong>Attending Physician:</strong></td>
         </tr>
         <tr>
-            <td style="padding: 5px; border: 1px solid black; text-align: center;"><strong>Room Number:</strong></td>
-            <td style="padding: 5px; border: 1px solid black; text-align: center;"><strong>Hospital Number:</strong></td>
-            <td style="padding: 5px; border: 1px solid black; text-align: center;"><strong>Age/Gender:</strong></td>
-            <td style="padding: 5px; border: 1px solid black; text-align: center;"><strong>BOD:</strong></td>
+            <td style="padding: 5px; border: 1px solid black;"><strong>Room Number:</strong></td>
+            <td style="padding: 5px; border: 1px solid black;"><strong>Hospital Number:</strong></td>
+            <td style="padding: 5px; border: 1px solid black;"><strong>Age/Gender:</strong>{{ floor((strtotime($datum->bookingDate) - strtotime($datum->patient->birthdate))/(60*60*24*365.25)) }}/{{ $datum->patient->gender }}</td>
+            <td style="padding: 5px; border: 1px solid black;"><strong>BOD:</strong>{{ $datum->patient->birthdate }}</td>
         </tr>
     </table>
 </body>
