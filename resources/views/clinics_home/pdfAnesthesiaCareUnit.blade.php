@@ -78,5 +78,15 @@
         </div>
         @endif
     </div>
+    <table style="width: 100%; border-collapse: collapse;">
+        <tr>
+            <td style="width: 50%; padding: 5px; border: 1px solid black;">
+                <strong>Surgeon:</strong><br>
+            </td>
+            <td style="width: 50%; padding: 5px; border: 1px solid black;">
+                <strong>Anesthetist:</strong><br>
+            </td>
+        </tr>
+    </table>
 </body>
 
